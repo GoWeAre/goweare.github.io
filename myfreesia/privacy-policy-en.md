@@ -1,6 +1,6 @@
 # My Freesia Privacy Policy
 
-**Last updated: 2026-11-17**
+**Last updated: 2026-11-28**
 **Effective date: 2026-10-27**
 
 **Rewarded-ad amendment notice (2026-11-03):** The advertising provisions in §12 apply from 2026-11-03. Ads are shown only after confirming you are 16 or older and completing any required consent steps.
@@ -45,8 +45,9 @@ the sign-in provider.
 | Google | Google account identifier, email address, name, profile photo address (URL) |
 | Kakao | Kakao account identifier, nickname. **We do not request your email or profile photo.** |
 
-In the Android app, all three sign-in options open in a browser window; we receive the same information
-listed above.
+In the Android app, Google sign-in uses the device's Google account picker, Kakao sign-in uses the KakaoTalk app
+(or the Kakao Account sign-in screen if KakaoTalk is not installed), and Sign in with Apple opens in a browser
+window; we receive the same information listed above.
 
 Under **Connected Accounts** in Settings you can link several social accounts to one account or unlink
 them (at least one must remain). We receive the information in the table above for each account you link.
