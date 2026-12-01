@@ -31,7 +31,7 @@
 
 ## InMyPick
 
-- 이용약관: [한국어](setuppick/terms-ko.md)
-- 개인정보처리방침: [한국어](setuppick/privacy-policy-ko.md)
+- 이용약관: [한국어](inmypick/terms-ko.md)
+- 개인정보처리방침: [한국어](inmypick/privacy-policy-ko.md)
 
 문의 / Contact: go.we.are.official@gmail.com
