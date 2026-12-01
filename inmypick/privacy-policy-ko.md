@@ -91,7 +91,7 @@
 | Meta Platforms, Inc. | 인스타그램 채널 인증(자체 방침에 따라 처리) | 인증 요청과 그 결과 |
 
 - **국외 이전**: 위 Supabase·Cloudflare에 서비스 이용 시점마다 네트워크로 전송됩니다. 저장 위치는 대한민국(Supabase 서울 리전)이며, Cloudflare는 방문자와 가까운 지역의 서버에서 처리합니다. 보관 기간은 2항과 같습니다. 국외 이전을 원하지 않으면 서비스를 쓰지 않거나 페이지를 삭제할 수 있으나, 이 경우 서비스를 이용할 수 없습니다.
-- 개인정보처리방침: Supabase <https://supabase.com/privacy>, Cloudflare <https://www.cloudflare.com/privacypolicy/>
+- 연락처와 개인정보처리방침: Supabase privacy@supabase.com, <https://supabase.com/privacy> · Cloudflare dpo@cloudflare.com, <https://www.cloudflare.com/privacypolicy/>
 - 회사는 위 외에 이용자 정보를 제3자에게 팔거나 제공하지 않습니다.
 
 ## 4. 이용자의 권리
