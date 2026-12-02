@@ -1,6 +1,6 @@
 # My Freesia Privacy Policy
 
-**Last updated: 2026-11-28**
+**Last updated: 2026-12-03**
 **Effective date: 2026-10-27**
 
 **Rewarded-ad amendment notice (2026-11-03):** The advertising provisions in §12 apply from 2026-11-03. Ads are shown only after confirming you are 16 or older and completing any required consent steps.
@@ -28,14 +28,15 @@ how you can delete it.
 ### 2.1 Guest mode ("Browse")
 
 If you use the app as a guest without signing in, **your planner records are not stored on our server.** Everything you
-write stays on this device only and is removed when you delete the app or reset the device. Purchases
-and syncing between devices are not available in guest mode.
+write stays on this device only and is removed when you delete the app or reset the device. Syncing
+between devices is not available in guest mode. Guests can buy Premium (§3.4); paid themes and stickers require
+sign-in.
 
 If you later sign in, the records on this device move into that account and are saved on the server.
 
 ### 2.2 Social sign-in
 
-To keep your records across devices or to buy Premium, sign in with one of the accounts below. Signing
+To keep your records across devices or to save purchased Premium to an account, sign in with one of the accounts below. Signing
 in creates an account on our authentication server (Supabase Auth), and we receive the following from
 the sign-in provider.
 
@@ -119,7 +120,7 @@ device (§3.7).
 
 ### 3.4 Purchase information
 
-In the iOS app, premium and paid themes are bought through the App Store (sign-in required). To confirm a purchase is
+In the iOS app, premium and paid themes are bought through the App Store. To confirm that a purchase made while signed in is
 genuine, the app sends the transaction information signed by the App Store to our server, which checks
 the signature against Apple's certificates and then stores:
 
@@ -131,6 +132,11 @@ the payment to your account. To keep your entitlements accurate when a refund, r
 outside the app, we receive **App Store Server Notifications** from Apple and update or remove the records
 above. **The app never receives or stores card numbers or other payment details**; Apple handles them
 directly.
+
+**Premium bought without signing in:** the app unlocks Premium by checking only the store purchase records on your
+device. It does not send payment information to our server or pass an account identifier to the store. If you later
+sign in, the app sends the transaction information to our server to save the purchase to your account, and the
+paragraphs above apply from then on.
 
 **Android (Google Play Billing):** in the Android app, purchases go through Google Play Billing. When you
 start a purchase, the app passes **your account identifier in the app** to Google to link the payment to
@@ -242,7 +248,7 @@ Some processors handle personal information outside Korea. As required by law, w
 | Google LLC | United States | (With Google sign-in) sign-in authentication information; IP address when looking up holidays or fonts; (Android purchases) account identifier and purchase token | On sign-in, lookup and purchase, over an encrypted connection | Per each company's policy |
 
 If you do not want your information transferred abroad, you can use guest mode (nothing is stored on the
-server) or delete your account. In that case syncing between devices and purchases are not available.
+server) or delete your account. In that case syncing between devices and purchases that require sign-in are not available.
 
 ## 6. Retention and deletion
 
