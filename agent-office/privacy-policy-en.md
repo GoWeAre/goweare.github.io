@@ -1,4 +1,4 @@
-# Agent Office Privacy Policy
+# CozyBusy Privacy Policy
 
 **Effective date: 2026-10-31**
 
@@ -6,7 +6,7 @@
 
 **Operator:** GoWeAre · **Contact:** go.we.are.official@gmail.com
 
-Agent Office ("the app") runs only on your computer. The operator does not collect, transmit, or sell your personal data through the app.
+CozyBusy ("the app") runs only on your computer. The operator does not collect, transmit, or sell your personal data through the app.
 
 **What the app reads.** Local Claude Code and Codex session logs you connect (project names, task status, timestamps, request and tool activity, usage) to show them on screen and in notifications. Original logs are never modified and the app does not call any AI model. Files in a session's working folder are read only when you request a preview.
 

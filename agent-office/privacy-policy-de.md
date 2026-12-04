@@ -1,4 +1,4 @@
-# Agent Office Datenschutzerklärung
+# CozyBusy Datenschutzerklärung
 
 **Gültig ab: 2026-10-31**
 
@@ -6,7 +6,7 @@
 
 **Betreiber:** GoWeAre · **Kontakt:** go.we.are.official@gmail.com
 
-Agent Office („die App“) ist eine Windows-App, die ausschließlich auf Ihrem Computer läuft. Der Betreiber erhebt, überträgt oder verkauft über die App keine personenbezogenen Daten von Ihnen.
+CozyBusy („die App“) ist eine Windows-App, die ausschließlich auf Ihrem Computer läuft. Der Betreiber erhebt, überträgt oder verkauft über die App keine personenbezogenen Daten von Ihnen.
 
 **Was die App liest.** Die lokalen Sitzungsprotokolle von Claude Code und Codex, die Sie verbinden (Projektnamen, Aufgabenstatus, Zeitstempel, Anfragen und Tool-Aktivitäten, Nutzung), um sie auf dem Bildschirm und in Benachrichtigungen anzuzeigen. Die Originalprotokolle werden nie verändert, und die App ruft kein KI-Modell auf. Dateien im Arbeitsordner einer Sitzung werden nur gelesen, wenn Sie eine Vorschau anfordern.
 

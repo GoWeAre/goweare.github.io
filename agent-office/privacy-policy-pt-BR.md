@@ -1,4 +1,4 @@
-# Política de Privacidade do Agent Office
+# Política de Privacidade do CozyBusy
 
 **Data de vigência: 2026-10-31**
 
@@ -6,7 +6,7 @@
 
 **Operador:** GoWeAre · **Contato:** go.we.are.official@gmail.com
 
-O Agent Office ("o app") é um app para Windows que roda somente no seu computador. O operador não coleta, transmite nem vende seus dados pessoais por meio do app.
+O CozyBusy ("o app") é um app para Windows que roda somente no seu computador. O operador não coleta, transmite nem vende seus dados pessoais por meio do app.
 
 **O que o app lê.** Os registros de sessão locais do Claude Code e do Codex que você conectar (nomes de projeto, status das tarefas, horários, atividade de solicitações e ferramentas, uso) para exibi-los na tela e em notificações. Os registros originais nunca são modificados e o app não chama nenhum modelo de IA. Os arquivos da pasta de trabalho de uma sessão só são lidos quando você solicita uma pré-visualização.
 

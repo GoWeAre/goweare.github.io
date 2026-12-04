@@ -1,4 +1,4 @@
-# Compras y reembolsos de Agent Office
+# Compras y reembolsos de CozyBusy
 
 **Fecha de entrada en vigor: 2026-10-31**
 
@@ -6,7 +6,7 @@
 
 **Operador:** GoWeAre · **Contacto:** go.we.are.official@gmail.com
 
-**Precio y compra.** Agent Office es una compra única (US$4.99 en Estados Unidos; los precios locales se muestran en cada tienda). No tiene suscripciones, compras dentro de la aplicación ni anuncios. Puede reinstalarla con la cuenta de la tienda con la que la compró. Las versiones de Microsoft Store y Steam son productos independientes; comprar una no incluye la otra.
+**Precio y compra.** CozyBusy es una compra única (US$4.99 en Estados Unidos; los precios locales se muestran en cada tienda). No tiene suscripciones, compras dentro de la aplicación ni anuncios. Puede reinstalarla con la cuenta de la tienda con la que la compró. Las versiones de Microsoft Store y Steam son productos independientes; comprar una no incluye la otra.
 
 **Antes de comprar.** En Steam hay una demo gratuita (una herramienta, un piso, 24 horas de uso). En Microsoft Store no hay una versión de prueba independiente. Compruebe lo siguiente:
 
