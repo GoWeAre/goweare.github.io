@@ -7,6 +7,8 @@
 
 **Android version notice (2026-11-17):** We added how the Android version distributed on Google Play handles purchases (Google Play Billing) and notifications (on-device only) to §2.2, §3.4, §3.5, §4, §5 and §6.
 
+**Tape rolls and ad rewards notice (from the tape roll update; effective on its release date):** We added tape rolls, which let you use tape on the page by length (cm). The remaining length of your tape rolls and the records of tape you receive and use are saved to your account (§3.10), and tape roll purchases were added to §3.4. If you are 16 or older and choose to, you can watch a rewarded ad to get tape; information in that case is handled as described in the new §12. When you delete your account, your tape records are deleted as well (§6).
+
 **Ads discontinued (2026-11-16):** Starting with the update that removes ads, the app no longer requests ads and no longer includes the Google AdMob SDK or Google's consent tool (UMP). Sticker sets can be tried free for 24 hours, once per set, without ads. While you use an earlier version that offers ads, the advertising provisions in §12 continue to apply.
 
 > This is a translation. If it differs from the Korean version, the Korean version prevails.
@@ -127,6 +129,11 @@ the signature against Apple's certificates and then stores:
 - Product, product type (subscription, lifetime or item), platform, the store's original transaction
   number, purchase time, subscription expiry time, and environment (real purchase or test)
 
+Tape rolls (consumables whose length goes down as you use them) are not stored in the record above; instead
+we save one line in the tape records in §3.10 with the pattern, length received, transaction number and
+time. Stores do not restore consumable purchases, so this record is the only basis for protecting your
+remaining length. You need to sign in to buy tape rolls.
+
 When you start a purchase, the app also passes **your account identifier in the app** to Apple to link
 the payment to your account. To keep your entitlements accurate when a refund, renewal or expiry happens
 outside the app, we receive **App Store Server Notifications** from Apple and update or remove the records
@@ -173,7 +180,7 @@ that restored it (one purchase applies to one account only).
   request time and account identifier are kept in the logs of our server provider (Supabase). They are
   used only for security and troubleshooting and are deleted automatically when the provider's log
   retention period ends.
-- **Optional rewarded ads:** Versions offering this feature include the Google AdMob SDK. See §12 for processing when you choose an ad. We do not use a separate app analytics or crash-reporting service.
+- **Optional rewarded ads:** Starting with the tape roll update, the app again includes the Google AdMob SDK and Google's consent tool (UMP). Ads are requested only when someone 16 or older chooses to watch one to get tape; see §12 for how that information is handled. We do not use a separate app analytics or crash-reporting service.
 
 ### 3.7 Information stored only on your device
 
@@ -207,6 +214,21 @@ photos.
   file from Google Fonts.
 
 In both cases your device's IP address may reach Google as part of the connection.
+
+### 3.10 Tape roll records (when signed in)
+
+When you use tape rolls, we save the following to your account. We use it only to keep your remaining
+length after reinstalling or changing devices, and to enforce the ad reward limit and match purchases and
+refunds.
+
+- Pattern, change in length (cm), reason (welcome gift, ad reward, purchase, refund or use), a key that
+  prevents the same event from being recorded twice (the store transaction number for purchases, the ad
+  transaction number sent by Google for ads, and a random value created by the app for use), time, and for
+  ad rewards the date on your device (the basis for the limit of 3 per day)
+
+The tape you stick on the page itself (position and shape) is saved with your planner records, like other
+stickers. Length used while offline is noted on this device until it is sent to our server. Guests cannot
+use tape rolls, and Premium users do not use up length, so no use records are kept for them.
 
 ## 4. Permissions
 
@@ -256,7 +278,7 @@ server) or delete your account. In that case syncing between devices and purchas
   only marked as deleted) are kept **until you delete your account**.
 - When you delete your account, your account information on the server (including linked social accounts),
   to-dos, events, challenges, mandala charts, notes, moods, D-days, diary photos and their list, carrot
-  records and yard layout, purchase verification records, push tokens and reminders are **all deleted
+  records and yard layout, tape roll records, purchase verification records, push tokens and reminders are **all deleted
   immediately**. Records left on this device are deleted as well.
 - Diary photos you delete in the app are deleted from the server as well.
 - Records of sent event reminders are deleted automatically 30 days after they are sent.
@@ -312,29 +334,51 @@ the change takes effect. Changes that matter more to you, such as collecting new
 - Email: go.we.are.official@gmail.com
 - Response time: within 10 days of receipt
 
-## 12. Optional rewarded ads and sticker trials (effective 2026-11-03)
+## 12. Optional rewarded ads (from the tape roll update)
 
-Starting with the update that removes ads, the advertising provisions in this section no longer apply. From that version, sticker trials are offered once per set without ads; only the tried set ID and its device-clock expiry are saved on this device and are not sent to our servers. A record that a set was tried stays on this device so the same set cannot be tried free again after removing the trial; deleting the app's data removes it. The text below applies to earlier versions that offer ads.
+This section applies from the tape roll update. The sticker trial ads in versions from 2026-11-03 to
+2026-11-16 ended with the update that removed ads; while you keep using one of those versions, §12 of the
+policy in effect at that time applies.
 
-Ad trials are offered only to people aged 16 or older. Before requesting ads, we ask you to declare whether you are at least 16. We do not collect your birth date; only your selected age range is saved on this device. Choosing under 16 prevents ad requests. Correct a mistaken selection in the shop under “Age for optional ads.” Basic features and sticker purchases remain available without ads.
+### Who and when
 
-### Choice and trial
+Ads are requested only when someone **16 or older** who is **signed in** taps “Watch an ad for 50 cm” on a
+tape roll. The first time you tap it, we ask you to confirm that you are 16 or older. We do not collect your
+birth date; only your selected age range is saved on this device. If you choose under 16, no ads are
+requested, and you can correct a mistaken selection under **Age for optional ads** in Settings. You can use
+basic features and buy tape rolls without watching ads. You can watch up to 3 ads per day (by your device's
+date).
 
-If you select “Watch an ad · try for 24 hours” or “Watch an ad · extend 24 hours,” Google AdMob (Google Mobile Ads SDK) serves an ad. You can use basic features or buy a set without watching ads. This section also applies to guests; keeping guest planner records on-device does not exclude advertising SDK processing.
+### Reward verification (server-side verification)
 
-After a completed ad, the set ID and device-clock expiry are saved only on-device, without server sync. Access lasts 24 hours. Expired trial information stays until you choose whether to keep it, remove the trial, or delete app data. Renewal or purchase reapplies the design. Removing a trial never deletes challenge progress or notes.
+Google, not the app, confirms whether you watched the ad to the end. For this, when an ad is requested the
+app includes **your account identifier in the app** (a random ID created when you signed in, not your email
+or name) and **the chosen pattern and your device's date** in the ad request sent to Google. When you finish
+the ad, Google signs these values together with the ad transaction number and sends them to our server,
+which checks the signature and then adds 50 cm to that account's tape records (§3.10).
 
 ### Advertising data and purposes
 
-Google may process IP-based approximate location, device/app/developer identifiers, ad views and interactions, and crash/performance diagnostics for ad delivery, measurement, troubleshooting and fraud prevention. Access to advertising identifiers depends on device permissions and settings.
+Google may process your IP address and the approximate location inferred from it, device/app/developer
+identifiers, ad views and interactions, crash/performance diagnostics, and the reward verification values
+above, for ad delivery, measurement, troubleshooting and fraud prevention. The app does not ask for
+permission to access the advertising identifier (IDFA).
 
-The app requests non-personalized ads; these still involve data processing. Planner content, moods, diaries, photos and social-login information are not included in ad requests. The SDK may use local storage and similar technologies for ads and consent management.
+The app requests non-personalized ads; these still involve the processing described above. Planner content,
+moods, diaries, photos and social sign-in information such as your email or name are not included in ad
+requests. The ad SDK may use local storage and similar technologies for ad delivery and consent management.
 
 ### External processing and controls
 
-Before ad requests, Google UMP checks consent and displays choices where required. Change available choices in the shop’s **Ad privacy options**. Options vary by region and device settings. Declining ads does not affect basic features or purchased sets.
+Before requesting ads, Google UMP checks your consent status and shows a choice screen where required. You
+can change related choices under **Ad privacy options** in Settings (shown only when needed, depending on
+your region and consent status); the available options vary by region and device settings. Declining ads
+does not affect basic features or the tape and Premium you have bought.
 
-Google LLC receives advertising data through encrypted connections when ads are requested and may process it on servers in the US and other countries. Retention and deletion follow Google’s policies and your consent/settings. Deleting your app account does not necessarily delete Google’s advertising records.
+Google LLC receives the information above over encrypted connections and may process it on servers in the
+US and other countries. Retention and deletion follow Google's policies and your consent and settings;
+deleting your account in the app does not necessarily delete all of Google's advertising records. Tape
+records on our server are deleted when you delete your account (§6).
 
 - [Google Privacy Policy](https://policies.google.com/privacy)
 - [How Google uses information from apps using its services](https://policies.google.com/technologies/partner-sites)
