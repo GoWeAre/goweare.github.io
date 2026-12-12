@@ -1,6 +1,6 @@
 # My Freesia Privacy Policy
 
-**Last updated: 2026-12-03**
+**Last updated: 2026-12-13**
 **Effective date: 2026-10-27**
 
 **Rewarded-ad amendment notice (2026-11-03):** The advertising provisions in §12 apply from 2026-11-03. Ads are shown only after confirming you are 16 or older and completing any required consent steps.
@@ -8,6 +8,8 @@
 **Android version notice (2026-11-17):** We added how the Android version distributed on Google Play handles purchases (Google Play Billing) and notifications (on-device only) to §2.2, §3.4, §3.5, §4, §5 and §6.
 
 **Tape rolls and ad rewards notice (from the tape roll update; effective on its release date):** We added tape rolls, which let you use tape on the page by length (cm). The remaining length of your tape rolls and the records of tape you receive and use are saved to your account (§3.10), and tape roll purchases were added to §3.4. If you are 16 or older and choose to, you can watch a rewarded ad to get tape; information in that case is handled as described in the new §12. When you delete your account, your tape records are deleted as well (§6).
+
+**Calendar marks notice (from the calendar marks update; effective on its release date):** We added a feature for stamping marks you create onto calendar dates. Each mark's name, shape and color and the dates you stamp are synced to your account in the same way as your other planner records (§3.1), and are deleted when you delete your account (§6).
 
 **Ads discontinued (2026-11-16):** Starting with the update that removes ads, the app no longer requests ads and no longer includes the Google AdMob SDK or Google's consent tool (UMP). Sticker sets can be tried free for 24 hours, once per set, without ads. While you use an earlier version that offers ads, the advertising provisions in §12 continue to apply.
 
@@ -84,14 +86,15 @@ For signed-in users, records are saved on the device and also **synced to our se
 | Notes | The day's one-line note (diary), weekly goals, daily challenge notes |
 | Today's mood | Mood for each day (one of five levels) |
 | D-days | Title, date, whether it is your featured D-day |
+| Calendar marks | Each mark's name, shape and color, and the dates you stamped |
 | Diary photo list | Identifiers of the photos attached to each day (the photos themselves: §3.2) |
 
 These records are used only to provide the service (syncing across devices and backup). We do not read
 them or use them for analytics or advertising (except to respond to lawful requests or to support
 requests you make).
 
-**Records you delete in the app:** when you delete a to-do, event, challenge, mandala chart, note, mood
-or D-day, the server copy is not removed right away; it is **only marked as deleted**. This lets us
+**Records you delete in the app:** when you delete a to-do, event, challenge, mandala chart, note, mood,
+D-day or calendar mark, the server copy is not removed right away; it is **only marked as deleted**. This lets us
 recover records lost to a device error or a faulty sync. Records marked as deleted are not shown in the
 app, and they are **permanently deleted together with your account** when you delete it.
 
@@ -265,7 +268,7 @@ Some processors handle personal information outside Korea. As required by law, w
 
 | Recipient | Country | Items transferred | When and how | Retention |
 |---|---|---|---|---|
-| Supabase Inc. | Republic of Korea (stored in the Seoul region). The processor is a US company and may process or access data from outside Korea when needed to run server functions or handle incidents | Account identifier, sign-in provider information (email, name, profile photo address, nickname), planner records (including notes, mood and D-days), diary photos, carrot records, purchase verification records, push tokens and reminder content, access logs | Whenever you use the app, over an encrypted connection | Until you delete your account (except as noted in §6) |
+| Supabase Inc. | Republic of Korea (stored in the Seoul region). The processor is a US company and may process or access data from outside Korea when needed to run server functions or handle incidents | Account identifier, sign-in provider information (email, name, profile photo address, nickname), planner records (including notes, mood, D-days and calendar marks), diary photos, carrot records, purchase verification records, push tokens and reminder content, access logs | Whenever you use the app, over an encrypted connection | Until you delete your account (except as noted in §6) |
 | Apple Inc. | United States | (With Apple sign-in) sign-in authentication requests, token revocation request on account deletion, push tokens and reminder content (notification title, event title), account identifier on purchase | On sign-in, deletion, notification and purchase, over an encrypted connection | Per each company's policy |
 | Google LLC | United States | (With Google sign-in) sign-in authentication information; IP address when looking up holidays or fonts; (Android purchases) account identifier and purchase token | On sign-in, lookup and purchase, over an encrypted connection | Per each company's policy |
 
@@ -277,7 +280,7 @@ server) or delete your account. In that case syncing between devices and purchas
 - Account information and records synced to the server (including records you deleted in the app that are
   only marked as deleted) are kept **until you delete your account**.
 - When you delete your account, your account information on the server (including linked social accounts),
-  to-dos, events, challenges, mandala charts, notes, moods, D-days, diary photos and their list, carrot
+  to-dos, events, challenges, mandala charts, notes, moods, D-days, calendar marks, diary photos and their list, carrot
   records and yard layout, tape roll records, purchase verification records, push tokens and reminders are **all deleted
   immediately**. Records left on this device are deleted as well.
 - Diary photos you delete in the app are deleted from the server as well.
