@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>침대늘보 : 영(0)보기 — BedSloth</title>
+  <meta name="description" content="많이 걸으면 혼나는 집순이·집돌이 전용 반대 만보기. 오늘도 침대 사수!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="침대늘보 : 영(0)보기 — BedSloth" />
+  <meta property="og:description" content="걸으면 진다! 적게 걸을수록 이기는 집순이·집돌이 전용 반대 만보기" />
+  <meta name="theme-color" content="#FBF7F0" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1C1917" media="(prefers-color-scheme: dark)" />
+  <style>
+    :root {
+      --bg: #FBF7F0;
+      --surface: #FFFFFF;
+      --border: #EAE2D6;
+      --text: #2C2520;
+      --muted: #6F645B;
+      --clay: #C96A4B;
+      --sage-bg: #EBF3EB;
+      --sage-ink: #3E6B48;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1C1917;
+        --surface: #26221F;
+        --border: #3A342F;
+        --text: #F5EFE6;
+        --muted: #B6ABA0;
+        --clay: #E38B6D;
+        --sage-bg: #243328;
+        --sage-ink: #9AD1A4;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang TC", "Noto Sans KR", sans-serif;
+    }
+    main {
+      width: 100%;
+      max-width: 400px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 28px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--sage-bg);
+      color: var(--sage-ink);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; line-height: 1.3; }
+    p { margin: 0 0 20px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .invite {
+      display: none;
+      margin: 0 0 20px;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: var(--sage-bg);
+      color: var(--sage-ink);
+    }
+    .invite.show { display: block; }
+    .invite-code {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin: 6px 0 10px;
+    }
+    .copy-btn {
+      border: 0;
+      border-radius: 12px;
+      padding: 8px 14px;
+      background: var(--surface);
+      color: var(--sage-ink);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .actions { display: grid; gap: 10px; }
+    a.store {
+      display: block;
+      text-decoration: none;
+      padding: 15px 18px;
+      border-radius: 16px;
+      font-weight: 700;
+      font-size: 16px;
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+    }
+    a.store.primary {
+      background: var(--clay);
+      border-color: var(--clay);
+      color: #FFFFFF;
+    }
+    .foot { margin-top: 18px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge" id="badge">🛏️ 반대 만보기</div>
+    <h1 id="title">침대늘보 : 영(0)보기</h1>
+    <p id="desc">많이 걸으면 늘보가 삐져서 혼내는 집순이·집돌이 전용 반대 만보기예요.</p>
+
+    <section class="invite" id="inviteBox" aria-live="polite">
+      <div id="inviteLabel">친구의 초대 코드 (가입 7일 안 입력 시 솜뭉치 50개)</div>
+      <div class="invite-code" id="inviteCode"></div>
+      <button class="copy-btn" id="copyBtn" type="button">초대 코드 복사하기</button>
+    </section>
+
+    <div class="actions" id="actions">
+      <a class="store" id="iosBtn" href="https://apps.apple.com/app/id6818112072">App Store에서 받기</a>
+      <a class="store" id="androidBtn" href="https://play.google.com/store/apps/details?id=com.goweare.bedsloth">Google Play에서 받기</a>
+    </div>
+
+    <p class="foot" id="foot">회원가입 없이 바로 시작 · 위치 미수집</p>
+  </main>
+
+  <script>
+    (function () {
+      const COPY = {
+        ko: {
+          badge: '🛏️ 반대 만보기',
+          title: '침대늘보 : 영(0)보기',
+          desc: '많이 걸으면 늘보가 삐져서 혼내는 집순이·집돌이 전용 반대 만보기예요.',
+          inviteLabel: '친구의 초대 코드 (가입 7일 안 입력 시 솜뭉치 50개)',
+          copy: '초대 코드 복사하기',
+          copied: '복사했어요! 앱에서 붙여 넣어 주세요',
+          ios: 'App Store에서 받기',
+          android: 'Google Play에서 받기',
+          foot: '회원가입 없이 바로 시작 · 위치 미수집'
+        },
+        en: {
+          badge: '🛏️ Anti-Pedometer',
+          title: 'BedSloth: Zero Pedometer',
+          desc: 'Set a daily step ceiling — go over it and your sloth pouts. A cozy app for proud homebodies.',
+          inviteLabel: 'Friend invite code (50 fluff each within 7 days)',
+          copy: 'Copy invite code',
+          copied: 'Copied! Paste it inside the app',
+          ios: 'Download on App Store',
+          android: 'Get it on Google Play',
+          foot: 'No sign-up required · No location tracking'
+        },
+        ja: {
+          badge: '🛏️ 逆万歩計',
+          title: 'ベッドナマケモノ：ゼロ歩計',
+          desc: '歩きすぎるとナマケモノがすねてツッコむ、インドア派のための逆万歩計です。',
+          inviteLabel: '友だちの招待コード（7日以内に入力で綿50個）',
+          copy: '招待コードをコピー',
+          copied: 'コピーしました！アプリで貼り付けてね',
+          ios: 'App Storeで入手',
+          android: 'Google Playで手に入れよう',
+          foot: '登録なしですぐ開始・位置情報なし'
+        },
+        'zh-Hant': {
+          badge: '🛏️ 反向計步器',
+          title: '賴床樹懶：零步計',
+          desc: '走太多路樹懶就會生氣碎念！專為宅宅設計的反向計步器。',
+          inviteLabel: '朋友的邀請碼（7天內輸入雙方各得50團棉花）',
+          copy: '複製邀請碼',
+          copied: '已複製！請在 App 裡貼上',
+          ios: '前往 App Store 下載',
+          android: '前往 Google Play 下載',
+          foot: '免註冊立即開始 · 不收集定位'
+        }
+      };
+
+      const rawLang = (navigator.language || 'en').toLowerCase();
+      const lang = rawLang.startsWith('ko')
+        ? 'ko'
+        : rawLang.startsWith('ja')
+          ? 'ja'
+          : rawLang.startsWith('zh')
+            ? 'zh-Hant'
+            : 'en';
+      const t = COPY[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      document.getElementById('badge').textContent = t.badge;
+      document.getElementById('title').textContent = t.title;
+      document.getElementById('desc').textContent = t.desc;
+      document.getElementById('inviteLabel').textContent = t.inviteLabel;
+      document.getElementById('copyBtn').textContent = t.copy;
+      document.getElementById('iosBtn').textContent = t.ios;
+      document.getElementById('androidBtn').textContent = t.android;
+      document.getElementById('foot').textContent = t.foot;
+
+      // ?code=ABCDEF 형태가 있으면 안전하게 영숫자만 뽑아 표시한다.
+      const params = new URLSearchParams(window.location.search);
+      const code = (params.get('code') || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 12);
+      if (code.length >= 4) {
+        document.getElementById('inviteCode').textContent = code;
+        document.getElementById('inviteBox').classList.add('show');
+        document.getElementById('copyBtn').addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(function () {
+              document.getElementById('copyBtn').textContent = t.copied;
+            }).catch(function () {});
+          }
+        });
+      }
+
+      // 기기 OS에 맞춰 주 버튼을 맨 위로 강조한다(초대 코드가 있으면 자동 리다이렉트하지 않아 복사 기회를 남긴다).
+      const ua = navigator.userAgent || '';
+      const isIOS = /iPhone|iPad|iPod/i.test(ua);
+      const isAndroid = /Android/i.test(ua);
+      const actions = document.getElementById('actions');
+      const iosBtn = document.getElementById('iosBtn');
+      const androidBtn = document.getElementById('androidBtn');
+
+      if (isIOS) {
+        iosBtn.classList.add('primary');
+        if (!code) window.location.replace(iosBtn.href);
+      } else if (isAndroid) {
+        androidBtn.classList.add('primary');
+        actions.insertBefore(androidBtn, iosBtn);
+        if (!code) window.location.replace(androidBtn.href);
+      } else {
+        iosBtn.classList.add('primary');
+      }
+    })();
+  </script>
+</body>
+</html>
