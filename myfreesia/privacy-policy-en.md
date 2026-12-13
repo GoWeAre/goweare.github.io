@@ -9,7 +9,9 @@
 
 **Tape rolls and ad rewards notice (from the tape roll update; effective on its release date):** We added tape rolls, which let you use tape on the page by length (cm). The remaining length of your tape rolls and the records of tape you receive and use are saved to your account (§3.10), and tape roll purchases were added to §3.4. If you are 16 or older and choose to, you can watch a rewarded ad to get tape; information in that case is handled as described in the new §12. When you delete your account, your tape records are deleted as well (§6).
 
-**Calendar marks notice (from the calendar marks update; effective on its release date):** We added a feature for stamping marks you create onto calendar dates. Each mark's name, shape and color and the dates you stamp are synced to your account in the same way as your other planner records (§3.1), and are deleted when you delete your account (§6).
+**Calendar marks notice (from the calendar marks update; effective on its release date):** We added a feature for stamping marks you create onto calendar dates. Each mark's name, shape and color and the dates you stamp are synced to your account in the same way as your other planner records (§3.1), and are deleted when you delete your account (§6). Starting with the period log update, new marks can no longer be created; marks you already made are kept as they are.
+
+**Period log notice (from the period log update; effective on its release date):** We added a feature for recording period days on the calendar with a heart and seeing the next expected date. When you are signed in, records are kept on the server only after being encrypted on your device, and the key exists only on your device and in your recovery code, so not even we can see the dates (§3.11). They are deleted when you delete your account (§6).
 
 **Ads discontinued (2026-11-16):** Starting with the update that removes ads, the app no longer requests ads and no longer includes the Google AdMob SDK or Google's consent tool (UMP). Sticker sets can be tried free for 24 hours, once per set, without ads. While you use an earlier version that offers ads, the advertising provisions in §12 continue to apply.
 
@@ -86,7 +88,7 @@ For signed-in users, records are saved on the device and also **synced to our se
 | Notes | The day's one-line note (diary), weekly goals, daily challenge notes |
 | Today's mood | Mood for each day (one of five levels) |
 | D-days | Title, date, whether it is your featured D-day |
-| Calendar marks | Each mark's name, shape and color, and the dates you stamped |
+| Calendar marks (if created in an earlier version) | Each mark's name, shape and color, and the dates you stamped |
 | Diary photo list | Identifiers of the photos attached to each day (the photos themselves: §3.2) |
 
 These records are used only to provide the service (syncing across devices and backup). We do not read
@@ -201,6 +203,7 @@ The following stays **on this device only** and is never sent to our server.
 - **Pet growth, focus timer records, app settings such as theme, font and time zone, and scheduled local
   notifications**
 - **Sign-in state:** your sign-in session is kept securely in the device Keychain.
+- **Period record key:** the key that encrypts your period records is kept only in the device Keychain (iOS) or Keystore (Android) (§3.11).
 
 ### 3.8 Export and sharing
 
@@ -232,6 +235,26 @@ refunds.
 The tape you stick on the page itself (position and shape) is saved with your planner records, like other
 stickers. Length used while offline is noted on this device until it is sent to our server. Guests cannot
 use tape rolls, and Premium users do not use up length, so no use records are kept for them.
+
+### 3.11 Period log (end-to-end encrypted)
+
+When you mark a period day on the calendar with a heart, the record is first saved on this device. The next
+expected date is also calculated only on this device, from your past records.
+
+- **Guests:** records stay only on this device and are never sent to the server.
+- **When signed in:** so you can get your records back on a new device, they are **encrypted on this device first**
+  and kept on the server as a single block. The server stores only the ciphertext (your daily records and edit
+  times, encrypted with AES-256-GCM), the random value used for encryption, a fingerprint that tells keys apart, a
+  format number and the time it was last saved.
+- The key that decrypts it exists only in this device's Keychain (iOS) or Keystore (Android) and in the **recovery
+  code** shown to you; it is never sent to the server. This means neither we nor our server provider can see your
+  period dates. If you lose your recovery code, your records cannot be restored on a new device, and we cannot
+  recover them for you.
+- Period records are not used for notifications, ads or analytics, and are not synced along with your other planner
+  records.
+- In **Settings > Period log** you can turn the feature off (your records are kept), or use **Delete all** to
+  erase the records on this device and on the server. After Delete all, only a ciphertext with no records remains on
+  the server, and it is deleted when you delete your account.
 
 ## 4. Permissions
 
@@ -268,7 +291,7 @@ Some processors handle personal information outside Korea. As required by law, w
 
 | Recipient | Country | Items transferred | When and how | Retention |
 |---|---|---|---|---|
-| Supabase Inc. | Republic of Korea (stored in the Seoul region). The processor is a US company and may process or access data from outside Korea when needed to run server functions or handle incidents | Account identifier, sign-in provider information (email, name, profile photo address, nickname), planner records (including notes, mood, D-days and calendar marks), diary photos, carrot records, purchase verification records, push tokens and reminder content, access logs | Whenever you use the app, over an encrypted connection | Until you delete your account (except as noted in §6) |
+| Supabase Inc. | Republic of Korea (stored in the Seoul region). The processor is a US company and may process or access data from outside Korea when needed to run server functions or handle incidents | Account identifier, sign-in provider information (email, name, profile photo address, nickname), planner records (including notes, mood, D-days and calendar marks), encrypted period records (which neither we nor the processor can open), diary photos, carrot records, purchase verification records, push tokens and reminder content, access logs | Whenever you use the app, over an encrypted connection | Until you delete your account (except as noted in §6) |
 | Apple Inc. | United States | (With Apple sign-in) sign-in authentication requests, token revocation request on account deletion, push tokens and reminder content (notification title, event title), account identifier on purchase | On sign-in, deletion, notification and purchase, over an encrypted connection | Per each company's policy |
 | Google LLC | United States | (With Google sign-in) sign-in authentication information; IP address when looking up holidays or fonts; (Android purchases) account identifier and purchase token | On sign-in, lookup and purchase, over an encrypted connection | Per each company's policy |
 
@@ -280,7 +303,7 @@ server) or delete your account. In that case syncing between devices and purchas
 - Account information and records synced to the server (including records you deleted in the app that are
   only marked as deleted) are kept **until you delete your account**.
 - When you delete your account, your account information on the server (including linked social accounts),
-  to-dos, events, challenges, mandala charts, notes, moods, D-days, calendar marks, diary photos and their list, carrot
+  to-dos, events, challenges, mandala charts, notes, moods, D-days, calendar marks, encrypted period records, diary photos and their list, carrot
   records and yard layout, tape roll records, purchase verification records, push tokens and reminders are **all deleted
   immediately**. Records left on this device are deleted as well.
 - Diary photos you delete in the app are deleted from the server as well.
@@ -324,12 +347,15 @@ without delay. A guardian can ask us to delete it by emailing us below.
   through server functions.
 - Diary photo storage is private, and only you can access your account's folder.
 - Your sign-in session and app lock passcode are kept in the device Keychain.
+- Period records are sent to the server only after being encrypted on your device (end-to-end encryption), and the key is never sent to the server (§3.11).
 
 ## 10. Changes to this policy
 
 If this policy changes, we will let you know through an in-app notice or an update, at least 7 days before
-the change takes effect. Changes that matter more to you, such as collecting new items, will be announced
-30 days in advance.
+the change takes effect. Changes that work against you, such as using information we already have for new
+purposes or starting a new third-party sharing or overseas transfer, will be announced 30 days in advance.
+However, when we add a new feature and it stores new items only when you use that feature, the change applies
+from that update, and we announce it at the top of this policy and in the update notes.
 
 ## 11. Contact
 
