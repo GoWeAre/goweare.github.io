@@ -4,8 +4,8 @@ lang: en
 
 # I Had A Sword — Privacy Policy
 
-**Last updated: 2026-10-07**
-**Effective: 2026-10-07**
+**Last updated: 2026-12-15**
+**Effective: 2026-12-15**
 
 ---
 
@@ -41,6 +41,7 @@ Your email address is used only to identify and recover your account. It is not 
 | Nickname | Shown in rankings, arena, friends, and guilds | Yes |
 | Country | Shown next to your nickname; country rankings | Yes |
 | Guild name, guild notice | Guild features | Yes — the name to all players, the notice to guild members |
+| Chat messages | Talking with other players in guild chat (and in public channels when they are open); handling reports | Yes — to players in the same chat room, together with your nickname and country |
 | Text you add to a share image | Creating an image to share | Only to people you choose to share with |
 | Coupon codes | Granting rewards | No |
 
@@ -71,7 +72,7 @@ To verify a purchase and deliver the item, we store:
 - The purchase receipt and order number issued by the store, the product identifier, purchase time, currency, and amount
 - A record linking the order number to your game account — used to confirm refunds
 
-If you receive a refund from the store, the store notifies us. We review this information to prevent refund abuse, and may restrict use of the game if a policy violation is confirmed.
+If you receive a refund from the store, the store notifies us. To prevent refund abuse, an account whose purchase was refunded may be **restricted automatically** when the refund is matched to that account. If you think this is a mistake, contact us at the address in §13 and a person will review it.
 
 ### 3.4 Information collected automatically
 
@@ -115,7 +116,7 @@ We **do not sell** the information we collect. We entrust processing to the foll
 |---|---|---|
 | Microsoft Corporation (PlayFab) | Accounts, game progress, rankings, friends, guilds, purchase receipt validation | https://privacy.microsoft.com/privacystatement |
 | Google LLC (AdMob, consent message UMP) | Serving ads, confirming rewarded ad views, managing ad consent | https://policies.google.com/technologies/ads |
-| Google LLC (Firebase, Google Cloud) | Storing the link between purchase order numbers and accounts; confirming refunds | https://policies.google.com/privacy |
+| Google LLC (Firebase, Google Cloud) | Storing the link between purchase order numbers and accounts; confirming refunds; chat | https://policies.google.com/privacy |
 | Google LLC (Sign-in, Google Play Games, Google Play billing) | Account sign-in, payment processing | https://policies.google.com/privacy |
 | Apple Inc. (Sign in with Apple, App Store payments) | Account sign-in, payment processing, refund notifications | https://www.apple.com/legal/privacy/ |
 | Unity Technologies | Game engine, purchasing module | https://unity.com/legal/privacy-policy |
@@ -128,6 +129,7 @@ These processors handle personal information outside your country.
 |---|---|---|---|---|
 | Microsoft Corporation (PlayFab) | United States | Account identifier, linked Google/Apple account identifiers and Google email (if linked), nickname, country, game progress, purchase receipts, device information, access logs | Continuously while you use the game, over an encrypted connection | Until you delete your account (except as noted in §7) |
 | Google LLC (Firebase, Google Cloud) | Republic of Korea (stored in the Seoul region); processing servers in the United States | Order number, account identifier, product identifier, purchase time | At purchase, encrypted | See §7 |
+| Google LLC (Firebase, chat) | Singapore | Chat identifier, nickname, country, chat messages, report records, block lists | While you use chat, encrypted | See §7 |
 | Google LLC (AdMob) | United States | Advertising ID, device information, approximate region | When an ad is loaded, encrypted | Google's policy |
 | Apple Inc. | United States | Sign-in authentication requests, payment and refund information | At sign-in and purchase, encrypted | Apple's policy |
 | Unity Technologies | United States | Device information, diagnostic information | While you use the game, encrypted | Unity's policy |
@@ -145,6 +147,7 @@ The game contains links to external communities (Naver Cafe, Discord). After you
 - Your account and game progress are kept **until you delete your account.**
 - When you delete your account, the account identifier, linked Google/Apple account information, nickname, country, game progress, friend list, and ranking records stored on our servers are deleted. Deletion starts as soon as you request it and may take some time to complete. A deleted account cannot be restored.
 - If a guild leader deletes their account, the guild passes to another member, or is disbanded if there are no other members.
+- **Chat:** Chat messages are deleted automatically **72 hours** after they are sent. When a message is reported, a copy of it (the message, the sender's nickname, country and chat identifier) is kept for **30 days** to handle the report, and is then deleted. Your chat data, including block lists, is deleted when you delete your account.
 - The following records remain after account deletion.
   - **Purchase records:** The link between purchase order numbers and the account identifier at the time, and purchase receipt validation records, are kept for **5 years** as records of payment and supply of goods under the Republic of Korea's Act on the Consumer Protection in Electronic Commerce, and are then deleted. They are used only for legal retention and refund confirmation.
   - Purchase records held by Google and Apple are subject to their own policies.
@@ -173,7 +176,67 @@ The game is not directed to children under 14 (or the minimum age required in yo
 
 If this policy changes, we will notify you through an in-game notice or an update. Material changes are announced at least 7 days before they take effect.
 
-## 12. Contact
+## 12. Additional information for users in the EEA, the UK and Switzerland
+
+This section applies if you are in the European Economic Area, the United Kingdom or Switzerland. It adds to the rest of this policy under the EU General Data Protection Regulation (GDPR), the UK GDPR and the Swiss Federal Act on Data Protection.
+
+### 12.1 Controller
+
+The controller of your personal information is GoWeAre, based in the Republic of Korea. You can reach us at the address in §13.
+
+### 12.2 Purposes and legal bases
+
+| What we do | Information used | Legal basis |
+|---|---|---|
+| Creating your account, saving game progress, rankings, friends, guilds, chat, mail and rewards | Account identifiers, nickname, country, game progress, chat messages | Performance of our contract with you (the game's terms) |
+| Verifying purchases and delivering items | Purchase receipts, order numbers, product, time, amount | Performance of our contract with you |
+| Keeping purchase records after account deletion (§7) | Order number, account identifier at the time, receipt validation records | Compliance with Korean law that applies to us, and our legitimate interest in establishing and defending legal claims |
+| Security, preventing cheating and refund abuse, handling chat reports, troubleshooting | Device information, access logs, purchase and refund records, reported chat messages | Our legitimate interests in keeping the game fair, secure and working |
+| Ads, including measuring them and preventing invalid traffic | Advertising ID, device information, approximate region | Your consent, collected through Google's consent message (UMP) |
+| Notifications and saving share images to your photos | Device permissions | Your consent, given through your device's permission prompt |
+
+You can withdraw consent at any time (see §8). Withdrawing does not affect processing that took place before.
+
+### 12.3 What you must provide
+
+An account identifier and game progress are needed to play, because the game runs on our servers. Linking a Google or Apple account, chatting, adding text to share images, entering coupons and allowing permissions are optional.
+
+### 12.4 Automated decisions
+
+When a store reports that a purchase was refunded, the account linked to that purchase may be restricted automatically (§3.3). You can contest this by contacting us, and a person will review the decision. A chat message that several players report may be hidden automatically; this hides the message only and does not restrict your account. If you consent to personalized ads, Google uses information about you to choose which ads to show.
+
+### 12.5 International transfers
+
+Some of the information listed in §5.1 is transferred outside the EEA, the UK and Switzerland.
+
+- **Republic of Korea:** The European Commission and the United Kingdom have recognized the Republic of Korea as providing an adequate level of protection.
+- **United States and Singapore:** For transfers to our processors (Microsoft, Google, Apple, Unity), we rely on the recipient's certification under the EU-U.S. Data Privacy Framework (and its UK and Swiss extensions) where the recipient is certified, and otherwise on the Standard Contractual Clauses approved by the European Commission (with the UK Addendum where applicable), which are included in each processor's data processing terms.
+
+You can ask us for more information about these safeguards at the address in §13.
+
+### 12.6 Your rights
+
+In addition to the rights in §8, you have the right to:
+
+- **access** the personal information we hold about you and receive a copy;
+- **rectify** information that is inaccurate;
+- **erase** your information (see §7 for records we must keep);
+- **restrict** our processing in certain cases;
+- **data portability** — receive information you gave us in a commonly used, machine-readable format;
+- **object** to processing based on our legitimate interests;
+- **withdraw consent** at any time, without affecting processing done before.
+
+To exercise these rights, email us at the address in §13. We may ask for information that confirms the account is yours. We reply within one month; if a request is complex, we may extend this by up to two more months and will tell you why.
+
+### 12.7 Complaints
+
+You have the right to lodge a complaint with a data protection supervisory authority, in particular in the country where you live, work or where you think an infringement occurred. For example: the Agencia Española de Protección de Datos (Spain), the Data Protection Commission (Ireland), the Information Commissioner's Office (UK) and the Federal Data Protection and Information Commissioner (Switzerland). We would appreciate the chance to address your concern first, so please contact us.
+
+### 12.8 Children
+
+The age at which you can consent to online services yourself is between 13 and 16, depending on your country (14 in Spain, 13 in the UK). If you are younger than that age, please use the game only with the permission of a parent or guardian, and consent to personalized ads must be given by them. If we learn that we hold a child's information without that permission, we delete it without delay.
+
+## 13. Contact
 
 - Privacy officer: GoWeAre representative
 - Contact: go.we.are.official@gmail.com

@@ -9,7 +9,7 @@
 
 ## 검터진다 (I Had A Sword)
 
-- 개인정보처리방침 / Privacy Policy / プライバシーポリシー / 隱私權政策: [한국어](ihadasword/privacy-policy-ko.md) · [English](ihadasword/privacy-policy-en.md) · [日本語](ihadasword/privacy-policy-ja.md) · [繁體中文](ihadasword/privacy-policy-zh-Hant.md)
+- 개인정보처리방침 / Privacy Policy / プライバシーポリシー / 隱私權政策: [한국어](ihadasword/privacy-policy-ko.md) · [English](ihadasword/privacy-policy-en.md) · [Español](ihadasword/privacy-policy-es.md) · [日本語](ihadasword/privacy-policy-ja.md) · [繁體中文](ihadasword/privacy-policy-zh-Hant.md)
 
 ## 피지 쏙쏙 시뮬레이터 (Pore Salon Simulator)
 
