@@ -1,6 +1,6 @@
 # My Freesia Privacy Policy
 
-**Last updated: 2026-12-13**
+**Last updated: 2026-12-15**
 **Effective date: 2026-10-27**
 
 **Rewarded-ad amendment notice (2026-11-03):** The advertising provisions in §12 apply from 2026-11-03. Ads are shown only after confirming you are 16 or older and completing any required consent steps.
@@ -12,6 +12,8 @@
 **Calendar marks notice (from the calendar marks update; effective on its release date):** We added a feature for stamping marks you create onto calendar dates. Each mark's name, shape and color and the dates you stamp are synced to your account in the same way as your other planner records (§3.1), and are deleted when you delete your account (§6). Starting with the period log update, new marks can no longer be created; marks you already made are kept as they are.
 
 **Period log notice (from the period log update; effective on its release date):** We added a feature for recording period days on the calendar with a heart and seeing the next expected date. When you are signed in, records are kept on the server only after being encrypted on your device, and the key exists only on your device and in your recovery code, so not even we can see the dates (§3.11). They are deleted when you delete your account (§6).
+
+**Usage time stats notice (from the usage time stats update; effective on its release date):** To improve the app and produce usage time statistics, the app sends our server the times it was open on screen, grouped by a random number (plus your account identifier if you are signed in) (§3.6). We never send your name, email or anything you write. You can turn it off in **Settings > Usage time stats**, and records are deleted automatically after 1 year (§6).
 
 **Ads discontinued (2026-11-16):** Starting with the update that removes ads, the app no longer requests ads and no longer includes the Google AdMob SDK or Google's consent tool (UMP). Sticker sets can be tried free for 24 hours, once per set, without ads. While you use an earlier version that offers ads, the advertising provisions in §12 continue to apply.
 
@@ -185,7 +187,13 @@ that restored it (one purchase applies to one account only).
   request time and account identifier are kept in the logs of our server provider (Supabase). They are
   used only for security and troubleshooting and are deleted automatically when the provider's log
   retention period ends.
-- **Optional rewarded ads:** Starting with the tape roll update, the app again includes the Google AdMob SDK and Google's consent tool (UMP). Ads are requested only when someone 16 or older chooses to watch one to get tape; see §12 for how that information is handled. We do not use a separate app analytics or crash-reporting service.
+- **Optional rewarded ads:** Starting with the tape roll update, the app again includes the Google AdMob SDK and Google's consent tool (UMP). Ads are requested only when someone 16 or older chooses to watch one to get tape; see §12 for how that information is handled. We do not use any other third-party app analytics or crash-reporting service.
+- **Usage time records** — to improve the app and produce usage time statistics, the app sends our server
+  the start and end time of each stretch it is open on screen, along with the device type (iOS or Android)
+  and app version. These records are grouped by a random number the app creates on this device, plus your
+  account identifier if you are signed in. Guests (including users under 14) are recorded the same way. We
+  never send your name, email, a hardware device identifier or anything you write in the app. Turn off
+  **Settings > Usage time stats** to stop sending them; records not yet sent are deleted as well.
 
 ### 3.7 Information stored only on your device
 
@@ -308,6 +316,8 @@ server) or delete your account. In that case syncing between devices and purchas
   immediately**. Records left on this device are deleted as well.
 - Diary photos you delete in the app are deleted from the server as well.
 - Records of sent event reminders are deleted automatically 30 days after they are sent.
+- Usage time records (§3.6) are deleted automatically after 1 year. When you delete your account, its usage
+  time records are deleted immediately as well.
 - Access logs are deleted automatically when the server provider's log retention period ends. A record of
   the account deletion (such as the deleted account's identifier) may remain in these logs until then.
 - The payment history itself is kept by Apple or Google, whichever processed the payment, under its own
