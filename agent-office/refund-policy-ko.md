@@ -1,6 +1,6 @@
 # 코지비지 구매·환불 안내
 
-**시행일: 2026-10-31**
+**시행일: 2026-12-26**
 
 ---
 
@@ -11,7 +11,7 @@
 **구매 전 확인.** Steam에서는 무료 데모(도구 1개·층 1개, 누적 사용 24시간)를 제공합니다. Microsoft Store에는 별도 체험판이 없습니다. 구매 전에 다음을 확인해 주세요.
 
 - Windows 10(빌드 19041) 이상 64비트, Microsoft Edge WebView2 Runtime
-- 같은 컴퓨터에서 Claude Code 또는 Codex를 사용하고 있어야 실제 작업이 표시됩니다
+- 같은 컴퓨터에서 지원 도구 중 하나 이상을 사용하고 있어야 실제 작업이 표시됩니다 (기본 지원: Claude Code, Codex, Antigravity / 실험적 지원(베타): Gemini CLI, OpenCode, Cursor)
 - 화면 언어: 한국어, English, 日本語, 繁體中文, Deutsch, Español, Português (Brasil)
 - 앱 안의 "체험 화면 보기"로 코딩 도구 연결 없이 화면을 둘러볼 수 있습니다
 

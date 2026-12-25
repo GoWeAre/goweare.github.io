@@ -1,6 +1,6 @@
 # CozyBusy 購買與退款說明
 
-**生效日期：2026-10-31**
+**生效日期：2026-12-26**
 
 ---
 
@@ -11,7 +11,7 @@
 **購買前請確認。** Steam 提供免費試玩版(1 個工具、1 層樓、累計使用 24 小時)。Microsoft Store 沒有另外提供試用版。請在購買前確認以下事項：
 
 - Windows 10（組建 19041）以上 64 位元版本，以及 Microsoft Edge WebView2 Runtime
-- 必須在同一部電腦上使用 Claude Code 或 Codex，才會顯示實際工作
+- 必須在同一部電腦上使用至少一個支援的工具，才會顯示實際工作（正式支援：Claude Code、Codex、Antigravity；實驗性支援（測試版）：Gemini CLI、OpenCode、Cursor）
 - 介面語言：한국어、English、日本語、繁體中文、Deutsch、Español、Português (Brasil)
 - 可透過應用程式內的「體驗畫面」，在不連結任何程式開發工具的情況下瀏覽畫面
 

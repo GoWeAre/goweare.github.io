@@ -1,6 +1,6 @@
 # CozyBusy 購入・返金のご案内
 
-**施行日: 2026-10-31**
+**施行日: 2026-12-26**
 
 ---
 
@@ -11,7 +11,7 @@
 **購入前のご確認。** Steamでは無料デモ(ツール1つ・フロア1つ、累計使用24時間)を提供しています。Microsoft Storeには別途の体験版はありません。購入前に次の点をご確認ください。
 
 - Windows 10（ビルド19041）以降の64ビット版、Microsoft Edge WebView2 Runtime
-- 実際の作業を表示するには、同じコンピューターでClaude CodeまたはCodexを使用している必要があります
+- 実際の作業を表示するには、同じコンピューターで対応ツールを1つ以上使用している必要があります（標準対応：Claude Code、Codex、Antigravity／試験的対応（ベータ）：Gemini CLI、OpenCode、Cursor）
 - 表示言語：한국어、English、日本語、繁體中文、Deutsch、Español、Português (Brasil)
 - アプリ内の「デモ表示」で、コーディングツールを接続せずに画面を見て回ることができます
 

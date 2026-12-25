@@ -1,6 +1,6 @@
 # Compras e reembolsos do CozyBusy
 
-**Data de vigência: 2026-10-31**
+**Data de vigência: 2026-12-26**
 
 ---
 
@@ -11,7 +11,7 @@
 **Antes de comprar.** Na Steam há uma demo gratuita (uma ferramenta, um andar, 24 horas de uso). Na Microsoft Store não há versão de avaliação separada. Verifique:
 
 - Windows 10 (build 19041) ou posterior, 64 bits, com o Microsoft Edge WebView2 Runtime
-- É preciso usar o Claude Code ou o Codex no mesmo computador para que tarefas reais apareçam
+- É preciso usar pelo menos uma ferramenta compatível no mesmo computador para que tarefas reais apareçam (compatíveis: Claude Code, Codex, Antigravity; experimentais em beta: Gemini CLI, OpenCode, Cursor)
 - Idiomas: 한국어, English, 日本語, 繁體中文, Deutsch, Español, Português (Brasil)
 - A "visualização de demonstração" no app mostra o escritório sem conectar nenhuma ferramenta de programação
 
