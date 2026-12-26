@@ -62,6 +62,7 @@ Deleting your account **immediately and permanently** deletes the following from
 - Reports you made and reports about you
 - Ranking information (including your device time zone and daily ranking results, titles and streaks)
 - Friend requests (sent and received requests and your request setting)
+- Lounging duel records (including steps and results)
 
 Deletion cannot be undone.
 
