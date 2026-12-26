@@ -6,7 +6,7 @@
 
 **Betreiber:** GoWeAre · **Kontakt:** go.we.are.official@gmail.com
 
-**Preis und Kauf.** CozyBusy ist ein Einmalkauf (US$4.99 in den USA; lokale Preise werden im jeweiligen Store angezeigt). Es gibt keine Abonnements, In-App-Käufe oder Werbung. Sie können die App mit dem Store-Konto, mit dem Sie sie gekauft haben, erneut installieren. Die Versionen im Microsoft Store und auf Steam sind separate Produkte; der Kauf der einen schließt die andere nicht ein.
+**Preis und Kauf.** CozyBusy ist ein Einmalkauf (US$6.99 in den USA; lokale Preise werden im jeweiligen Store angezeigt). Es gibt keine Abonnements, In-App-Käufe oder Werbung. Sie können die App mit dem Store-Konto, mit dem Sie sie gekauft haben, erneut installieren. Die Versionen im Microsoft Store und auf Steam sind separate Produkte; der Kauf der einen schließt die andere nicht ein.
 
 **Vor dem Kauf.** Auf Steam gibt es eine kostenlose Demo (ein Tool, eine Etage, 24 Stunden Nutzung). Im Microsoft Store gibt es keine separate Testversion. Bitte prüfen Sie:
 
