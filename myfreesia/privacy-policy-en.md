@@ -1,6 +1,6 @@
 # My Freesia Privacy Policy
 
-**Last updated: 2026-12-15**
+**Last updated: 2026-12-27**
 **Effective date: 2026-10-27**
 
 **Rewarded-ad amendment notice (2026-11-03):** The advertising provisions in §12 apply from 2026-11-03. Ads are shown only after confirming you are 16 or older and completing any required consent steps.
@@ -14,6 +14,8 @@
 **Period log notice (from the period log update; effective on its release date):** We added a feature for recording period days on the calendar with a heart and seeing the next expected date. When you are signed in, records are kept on the server only after being encrypted on your device, and the key exists only on your device and in your recovery code, so not even we can see the dates (§3.11). They are deleted when you delete your account (§6).
 
 **Usage time stats notice (from the usage time stats update; effective on its release date):** To improve the app and produce usage time statistics, the app sends our server the times it was open on screen, grouped by a random number (plus your account identifier if you are signed in) (§3.6). We never send your name, email or anything you write. You can turn it off in **Settings > Usage time stats**, and records are deleted automatically after 1 year (§6).
+
+**Pet notice (from the pet egg update; effective on its release date):** The pet's currency is now called petals instead of carrots, and we added eggs that hatch into an animal based on how often you do planner activities (§3.3). People 16 or older can also choose to watch a rewarded ad on the pet screen (§12). We are also correcting our earlier statement that a signed-in user's pet growth is stored only on the device. Since the November 2026 update it has also been stored on our server so your pet carries over when you change devices, and it is deleted when you delete your account (§6).
 
 **Ads discontinued (2026-11-16):** Starting with the update that removes ads, the app no longer requests ads and no longer includes the Google AdMob SDK or Google's consent tool (UMP). Sticker sets can be tried free for 24 hours, once per set, without ads. While you use an earlier version that offers ads, the advertising provisions in §12 continue to apply.
 
@@ -113,19 +115,25 @@ The camera and photo library are used only when you tap to attach a photo, and t
 any photos other than the ones you pick. When you delete a photo in the app, it is deleted from the
 server as well.
 
-### 3.3 Pet and carrots
+### 3.3 Pet and petals
 
-Planner activities such as completing to-dos or logging your mood earn **carrots**, the pet's currency,
-which you can spend on decorations for your pet's yard. For signed-in users, carrots are managed on the
-server to prevent abuse, and we store:
+Planner activities such as completing to-dos or logging your mood earn **petals** (called carrots in earlier
+versions), the pet's currency, which you can spend on pet features such as decorations for the yard or
+hatching an egg right away. For signed-in users, petals are managed on the server to prevent abuse, and the
+pet is synced to your account so it carries over when you change devices. We store:
 
-- Carrot earning and spending records: type of activity (for example, completing a to-do), amount earned
-  or spent, a key that prevents double crediting, the date on your device, and the time. When you get a
-  decoration, which one.
+- Petal earning and spending records: type of activity (for example, completing a to-do), amount earned
+  or spent, what they were spent on, a key that prevents double crediting, the date on your device, and the
+  time. When you get a decoration, which one.
 - How decorations are arranged in your pet's yard
+- Your pet's state: its name, animal and personality, growth points, when and how often you fed and petted it,
+  your last visit, its condition after a long break, and the names and dates of pets you have been with
+- Activity counts while an egg is incubating: the type and number of activities per day, and how many were in
+  the morning or at night (the last 14 active days). These are used only to decide which animal hatches and
+  are erased once it hatches.
 
-Carrots are not sold for money and cannot be exchanged for cash. The pet's growth is stored only on your
-device (§3.7).
+We do not look at what you write in notes, which mood you chose, or your period records to decide the animal.
+Petals are not sold for money and cannot be exchanged for cash.
 
 ### 3.4 Purchase information
 
@@ -187,7 +195,7 @@ that restored it (one purchase applies to one account only).
   request time and account identifier are kept in the logs of our server provider (Supabase). They are
   used only for security and troubleshooting and are deleted automatically when the provider's log
   retention period ends.
-- **Optional rewarded ads:** Starting with the tape roll update, the app again includes the Google AdMob SDK and Google's consent tool (UMP). Ads are requested only when someone 16 or older chooses to watch one to get tape; see §12 for how that information is handled. We do not use any other third-party app analytics or crash-reporting service.
+- **Optional rewarded ads:** Starting with the tape roll update, the app again includes the Google AdMob SDK and Google's consent tool (UMP). Ads are requested only when someone 16 or older chooses to watch one to get tape or use a pet feature; see §12 for how that information is handled. We do not use any other third-party app analytics or crash-reporting service.
 - **Usage time records** — to improve the app and produce usage time statistics, the app sends our server
   the start and end time of each stretch it is open on screen, along with the device type (iOS or Android)
   and app version. These records are grouped by a random number the app creates on this device, plus your
@@ -208,7 +216,7 @@ The following stays **on this device only** and is never sent to our server.
   D-day are placed in a shared storage area on the device reserved for the app (App Group) so the widget
   can read them. If you add a widget, this content is shown on your Home Screen or Lock Screen and may be
   seen by anyone who can see your device.
-- **Pet growth, focus timer records, app settings such as theme, font and time zone, and scheduled local
+- **Focus timer records, app settings such as theme, font and time zone, and scheduled local
   notifications**
 - **Sign-in state:** your sign-in session is kept securely in the device Keychain.
 - **Period record key:** the key that encrypts your period records is kept only in the device Keychain (iOS) or Keystore (Android) (§3.11).
@@ -288,7 +296,7 @@ only as far as needed to run the service.
 
 | Processor | What they do | Privacy policy |
 |---|---|---|
-| Supabase Inc. | Authentication; storing planner records, diary photos, carrot records, purchase verification records, push tokens and reminders; running server functions | https://supabase.com/privacy |
+| Supabase Inc. | Authentication; storing planner records, diary photos, petal records and pet state, purchase verification records, push tokens and reminders; running server functions | https://supabase.com/privacy |
 | Apple Inc. | Sign in with Apple, token revocation on account deletion, delivering push notifications (APNs), App Store payments and server notifications | https://www.apple.com/legal/privacy/ |
 | Google LLC | Google sign-in (if you choose it), public holiday lookup, fonts for PDFs, Google Play Billing and Real-time developer notifications (Android); optional AdMob rewarded ads (§12) | https://policies.google.com/privacy |
 | Kakao Corp. | Kakao sign-in (if you choose it); unlinking the app from your Kakao account when you delete your account | https://www.kakao.com/policy/privacy |
@@ -299,7 +307,7 @@ Some processors handle personal information outside Korea. As required by law, w
 
 | Recipient | Country | Items transferred | When and how | Retention |
 |---|---|---|---|---|
-| Supabase Inc. | Republic of Korea (stored in the Seoul region). The processor is a US company and may process or access data from outside Korea when needed to run server functions or handle incidents | Account identifier, sign-in provider information (email, name, profile photo address, nickname), planner records (including notes, mood, D-days and calendar marks), encrypted period records (which neither we nor the processor can open), diary photos, carrot records, purchase verification records, push tokens and reminder content, access logs | Whenever you use the app, over an encrypted connection | Until you delete your account (except as noted in §6) |
+| Supabase Inc. | Republic of Korea (stored in the Seoul region). The processor is a US company and may process or access data from outside Korea when needed to run server functions or handle incidents | Account identifier, sign-in provider information (email, name, profile photo address, nickname), planner records (including notes, mood, D-days and calendar marks), encrypted period records (which neither we nor the processor can open), diary photos, petal records and pet state, purchase verification records, push tokens and reminder content, access logs | Whenever you use the app, over an encrypted connection | Until you delete your account (except as noted in §6) |
 | Apple Inc. | United States | (With Apple sign-in) sign-in authentication requests, token revocation request on account deletion, push tokens and reminder content (notification title, event title), account identifier on purchase | On sign-in, deletion, notification and purchase, over an encrypted connection | Per each company's policy |
 | Google LLC | United States | (With Google sign-in) sign-in authentication information; IP address when looking up holidays or fonts; (Android purchases) account identifier and purchase token | On sign-in, lookup and purchase, over an encrypted connection | Per each company's policy |
 
@@ -311,8 +319,8 @@ server) or delete your account. In that case syncing between devices and purchas
 - Account information and records synced to the server (including records you deleted in the app that are
   only marked as deleted) are kept **until you delete your account**.
 - When you delete your account, your account information on the server (including linked social accounts),
-  to-dos, events, challenges, mandala charts, notes, moods, D-days, calendar marks, encrypted period records, diary photos and their list, carrot
-  records and yard layout, tape roll records, purchase verification records, push tokens and reminders are **all deleted
+  to-dos, events, challenges, mandala charts, notes, moods, D-days, calendar marks, encrypted period records, diary photos and their list, petal
+  records, pet state and yard layout, tape roll records, purchase verification records, push tokens and reminders are **all deleted
   immediately**. Records left on this device are deleted as well.
 - Diary photos you delete in the app are deleted from the server as well.
 - Records of sent event reminders are deleted automatically 30 days after they are sent.
@@ -353,7 +361,7 @@ without delay. A guardian can ask us to delete it by emailing us below.
 
 - All communication with our server is encrypted (HTTPS).
 - The database uses row-level security (RLS) so **each user can access only their own records**. Purchase
-  verification records and carrot records cannot be changed by the app directly; they are written only
+  verification records and petal records cannot be changed by the app directly; they are written only
   through server functions.
 - Diary photo storage is private, and only you can access your account's folder.
 - Your sign-in session and app lock passcode are kept in the device Keychain.
@@ -382,11 +390,12 @@ policy in effect at that time applies.
 ### Who and when
 
 Ads are requested only when someone **16 or older** who is **signed in** taps “Watch an ad for 50 cm” on a
-tape roll. The first time you tap it, we ask you to confirm that you are 16 or older. We do not collect your
+tape roll or one of the “Watch an ad” buttons on the pet screen (hatch now, new egg, call back; from the pet
+egg update). The first time you tap one, we ask you to confirm that you are 16 or older. We do not collect your
 birth date; only your selected age range is saved on this device. If you choose under 16, no ads are
 requested, and you can correct a mistaken selection under **Age for optional ads** in Settings. You can use
-basic features and buy tape rolls without watching ads. You can watch up to 3 ads per day (by your device's
-date).
+basic features and buy tape rolls without watching ads, and you can use petals for the pet features instead.
+You can watch up to 3 tape ads per day (by your device's date).
 
 ### Reward verification (server-side verification)
 
@@ -394,7 +403,9 @@ Google, not the app, confirms whether you watched the ad to the end. For this, w
 app includes **your account identifier in the app** (a random ID created when you signed in, not your email
 or name) and **the chosen pattern and your device's date** in the ad request sent to Google. When you finish
 the ad, Google signs these values together with the ad transaction number and sends them to our server,
-which checks the signature and then adds 50 cm to that account's tape records (§3.10).
+which checks the signature and then adds 50 cm to that account's tape records (§3.10). Pet ads carry
+only your account identifier and a value marking them as pet ads. Our server does not add that confirmation
+to your account records, though it may remain in access logs.
 
 ### Advertising data and purposes
 
