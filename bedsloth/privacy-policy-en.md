@@ -1,7 +1,7 @@
 # BedSloth Privacy Policy
 
-**Last updated: 2026-12-26**
-**Effective date: 2026-12-26**
+**Last updated: 2026-12-27**
+**Effective date: 2026-12-27**
 
 > This is a translation. If it differs from the Korean version, the Korean version prevails.
 
@@ -111,6 +111,7 @@ or health data). This is used to prevent ranking manipulation.
 | Records of decorations tried on for a day by watching an ad (decoration, date, end time, ad reward transaction ID) | Showing the one-day try-on (up to 3 a day), preventing duplicates |
 | Equipped decorations | Shown in your room and **to your friends and party members** |
 | Push token, app language, time zone, whether to receive party chat notifications and night-time updates, the type and time of updates held overnight (if friend updates are on) | Delivering friend update and party chat notifications |
+| Whether to receive rival alerts and when the last one was sent (if friend updates and rival alerts are on) | Sending an evening notification when another user has a similar step count that day |
 | Device time zone (e.g. Asia/Seoul) | Deciding your Tightrope ranking league (region). Not shown to other users |
 | Daily ranking results (league, that day's limit and step count, Tightrope rank, title, streak) | Showing yesterday's results, titles and the streak ranking. **Rank, title and streak appear in the ranking (top 100); titles are shown to friends and party members** |
 | Friend request records (sender, recipient, where they saw you (ranking, party or blanket), time, whether declined) and your setting for requests from people you don't know | Delivering and accepting friend requests. **The recipient sees the sender's nickname, character and where they saw them.** Unanswered requests are kept for 7 days; declined requests are kept for 30 days to prevent repeat requests, without telling the sender |
@@ -171,6 +172,10 @@ your device.
   Party chat notifications also **carry no message content** — only the sender's nickname — and are sent
   once until you read the chat (at most once a day). They are not sent between 11 p.m. and 8 a.m. You can
   turn them off separately with "Party chat" in settings.
+  **Rival alerts:** We may notify you in the evening when another user has a similar step count that day (at most once every
+  3 days). Our server compares users' step counts for the day to decide this. The notification **never says who the other
+  user is or how many steps either of you took**. You are never compared with someone if either of you has blocked the other. You can turn this off
+  with "Rival alerts" in Settings.
 
 Step limit alerts, quest reminders, report alerts, and come-back check-ins are **local
 notifications created on your device** and do not go through a server.
@@ -442,6 +447,7 @@ Coupang or Amazon.
   statistics (Firebase Analytics) after at most 14 months.
 - The push token, app language, time zone, and party chat and night-time notification settings are kept until you turn off "Friend updates"
   or delete your account, or for 90 days after you last opened the app.
+- The time the last rival alert was sent is deleted automatically after **3 days**. We do not store who you were compared with.
 - Records of friend updates held back at night (11 PM–8 AM) — the recipient, the type of update, and the time — are deleted once they are
   sent together in the morning, and automatically after **24 hours** at the latest.
 - Party chat messages are deleted automatically **7 days after they are sent**.
