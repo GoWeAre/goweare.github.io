@@ -1,6 +1,6 @@
 # CozyBusy Privacy Policy
 
-**Effective date: 2026-12-26**
+**Effective date: 2026-12-27**
 
 ---
 
@@ -17,6 +17,8 @@ CozyBusy ("the app") is a Windows and Mac app that runs only on your computer. T
 **Data sharing.** The app contains no analytics, advertising, account server, or log upload. The UI and collector communicate only on this computer (127.0.0.1). Windows, macOS, Microsoft Store, Steam, WebView2, and each AI coding tool handle data under their own policies.
 
 **Optional save sync.** When Steam Cloud is enabled or you select a synced folder such as OneDrive, that sync client (Steam, OneDrive, etc.) transfers a shared save file. It contains office and pet names, display language, lighting and theme, staff, user and pet appearance, owned furniture, lobby decoration, layout presets, life progress, and album names. Raw session logs, project paths, project-specific floor decoration, session nicknames and notes, and window links are not included. Transfer and retention follow each provider's policy; the operator does not receive your save file. Disconnecting sync or deleting the data on your computer does not delete copies already uploaded to the cloud.
+
+**Mac App Store version.** This version runs in the macOS sandbox and reads session logs only in folders you allow in the folder selection window. It saves that permission on your computer so it can read them the next time it runs. It does not read window information from other apps and has no window linking, opening or arranging and no save sync. Settings, progress and caches are stored in the app's own folder, `~/Library/Containers/com.goweare.cozybusy`, instead of the Mac folders listed above. This folder can remain after you delete the app; to remove the data as well, quit the app completely from the menu bar and delete this folder.
 
 **Deletion.** Uninstalling the Microsoft Store app removes its package-local storage, but a `%LOCALAPPDATA%\AgentOffice` folder created by an earlier ZIP version can remain. For the Steam or ZIP version on Windows, fully exit the app and delete the `%LOCALAPPDATA%\AgentOffice` folder to remove the data it created. On Mac, quit the app completely from the menu bar and delete the `~/Library/Application Support/AgentOffice`, `~/Library/WebKit/com.goweare.agentoffice` and `~/Library/Caches/com.goweare.agentoffice` folders. If the data folder remains, reinstalling as the same user keeps your progress. Original session logs are not deleted and are managed by each coding tool.
 

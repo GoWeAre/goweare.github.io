@@ -1,6 +1,6 @@
 # Política de Privacidade do CozyBusy
 
-**Data de vigência: 2026-12-26**
+**Data de vigência: 2026-12-27**
 
 ---
 
@@ -17,6 +17,8 @@ O CozyBusy ("o app") é um app para Windows e Mac que roda somente no seu comput
 **Compartilhamento de dados.** O app não contém ferramentas de análise, anúncios, servidor de contas nem envio de registros. A interface e o coletor se comunicam somente dentro deste computador (127.0.0.1). Windows, macOS, Microsoft Store, Steam, WebView2 e cada ferramenta de programação com IA tratam dados de acordo com suas próprias políticas.
 
 **Sincronização opcional de dados salvos.** Quando o Steam Cloud está ativado ou você seleciona uma pasta sincronizada, como o OneDrive, o cliente de sincronização correspondente (Steam, OneDrive etc.) transfere um arquivo de dados salvos compartilhado. Ele contém os nomes do escritório e do pet, o idioma de exibição, a iluminação e o tema, a aparência dos funcionários, do usuário e dos pets, os móveis adquiridos, a decoração do saguão, os layouts salvos, o progresso da vida no escritório e os nomes dos álbuns. Não inclui os registros de sessão originais, os caminhos de projetos, a decoração dos andares de cada projeto, os apelidos e anotações das sessões nem os vínculos de janelas. A transferência e a retenção seguem a política de cada provedor; o operador não recebe o seu arquivo de dados salvos. Desconectar a sincronização ou excluir os dados do seu computador não exclui as cópias já enviadas para a nuvem.
+
+**Versão da Mac App Store.** Esta versão é executada no sandbox do macOS e lê registros de sessão somente nas pastas que você permitir na janela de seleção de pastas. Ela salva essa permissão no seu computador para poder ler as pastas na próxima vez que for aberta. Ela não lê informações de janelas de outros apps e não inclui vincular, abrir ou organizar janelas de trabalho, nem a sincronização do progresso salvo. Configurações, progresso e cache ficam na pasta própria do app, `~/Library/Containers/com.goweare.cozybusy`, e não nas pastas do Mac indicadas acima. Essa pasta pode permanecer depois que o app é apagado; para remover também os dados, encerre o app completamente pela barra de menus e apague essa pasta.
 
 **Exclusão.** Desinstalar o app da Microsoft Store remove o armazenamento local do pacote, mas uma pasta `%LOCALAPPDATA%\AgentOffice` criada por uma versão ZIP anterior pode permanecer. Na versão Steam ou ZIP para Windows, feche o app completamente e exclua a pasta `%LOCALAPPDATA%\AgentOffice` para remover os dados criados por ele. No Mac, encerre o app completamente pela barra de menus e exclua as pastas `~/Library/Application Support/AgentOffice`, `~/Library/WebKit/com.goweare.agentoffice` e `~/Library/Caches/com.goweare.agentoffice`. Se a pasta de dados permanecer, reinstalar com o mesmo usuário mantém o seu progresso. Os registros de sessão originais não são excluídos e são gerenciados por cada ferramenta de programação.
 

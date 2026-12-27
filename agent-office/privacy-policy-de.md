@@ -1,6 +1,6 @@
 # CozyBusy Datenschutzerklärung
 
-**Gültig ab: 2026-12-26**
+**Gültig ab: 2026-12-27**
 
 ---
 
@@ -17,6 +17,8 @@ CozyBusy („die App“) ist eine App für Windows und Mac, die ausschließlich 
 **Datenweitergabe.** Die App enthält keine Analysetools, keine Werbung, keinen Kontoserver und keinen Protokoll-Upload. Benutzeroberfläche und Datensammler kommunizieren nur innerhalb dieses Computers (127.0.0.1). Windows, macOS, Microsoft Store, Steam, WebView2 und die jeweiligen KI-Coding-Tools verarbeiten Daten nach ihren eigenen Richtlinien.
 
 **Optionale Speichersynchronisierung.** Wenn Steam Cloud aktiviert ist oder Sie einen synchronisierten Ordner wie OneDrive auswählen, überträgt der jeweilige Synchronisierungsclient (Steam, OneDrive usw.) eine gemeinsame Speicherdatei. Sie enthält Büro- und Haustiernamen, Anzeigesprache, Beleuchtung und Design, das Aussehen von Mitarbeitern, Benutzerfigur und Haustieren, vorhandene Möbel, die Lobbygestaltung, Layoutvorlagen, den Lebensfortschritt und Albumnamen. Nicht enthalten sind Original-Sitzungsprotokolle, Projektpfade, projektspezifische Etagengestaltung, Spitznamen und Notizen zu Sitzungen sowie Fensterverknüpfungen. Übertragung und Aufbewahrung richten sich nach den Richtlinien des jeweiligen Anbieters; der Betreiber erhält Ihre Speicherdatei nicht. Wenn Sie die Synchronisierung trennen oder die Daten auf Ihrem Computer löschen, bleiben bereits hochgeladene Cloud-Kopien erhalten.
+
+**Version aus dem Mac App Store.** Diese Version läuft in der macOS-Sandbox und liest Sitzungsprotokolle nur in Ordnern, die Sie im Ordnerauswahlfenster freigeben. Die Freigabe wird auf Ihrem Computer gespeichert, damit die App die Protokolle auch beim nächsten Start lesen kann. Sie liest keine Fensterinformationen anderer Apps und bietet weder das Verknüpfen, Öffnen oder Anordnen von Arbeitsfenstern noch die Speichersynchronisierung. Einstellungen, Fortschritt und Caches liegen nicht in den oben genannten Mac-Ordnern, sondern im eigenen Ordner der App: `~/Library/Containers/com.goweare.cozybusy`. Dieser Ordner kann nach dem Löschen der App bestehen bleiben. Um auch die Daten zu entfernen, beenden Sie die App vollständig über die Menüleiste und löschen Sie diesen Ordner.
 
 **Löschung.** Beim Deinstallieren der Microsoft-Store-App wird ihr lokaler Paketspeicher entfernt; ein von einer früheren ZIP-Version angelegter Ordner `%LOCALAPPDATA%\AgentOffice` kann jedoch erhalten bleiben. Bei der Steam- oder ZIP-Version unter Windows beenden Sie die App vollständig und löschen den Ordner `%LOCALAPPDATA%\AgentOffice`, um die von ihr erstellten Daten zu entfernen. Auf dem Mac beenden Sie die App vollständig über die Menüleiste und löschen die Ordner `~/Library/Application Support/AgentOffice`, `~/Library/WebKit/com.goweare.agentoffice` und `~/Library/Caches/com.goweare.agentoffice`. Bleibt der Datenordner erhalten, behalten Sie bei einer Neuinstallation unter demselben Benutzer Ihren Fortschritt. Die Original-Sitzungsprotokolle werden nicht gelöscht und vom jeweiligen Coding-Tool verwaltet.
 

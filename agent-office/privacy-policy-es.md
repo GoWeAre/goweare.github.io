@@ -1,6 +1,6 @@
 # Política de privacidad de CozyBusy
 
-**Fecha de entrada en vigor: 2026-12-26**
+**Fecha de entrada en vigor: 2026-12-27**
 
 ---
 
@@ -17,6 +17,8 @@ CozyBusy ("la aplicación") es una aplicación para Windows y Mac que se ejecuta
 **Envío de datos.** La aplicación no contiene herramientas de análisis, publicidad, servidor de cuentas ni carga de registros. La interfaz y el recopilador se comunican solo dentro de esta computadora (127.0.0.1). Windows, macOS, Microsoft Store, Steam, WebView2 y cada herramienta de programación con IA tratan los datos según sus propias políticas.
 
 **Sincronización opcional de la partida guardada.** Si Steam Cloud está activado o usted selecciona una carpeta sincronizada, como OneDrive, el cliente de sincronización correspondiente (Steam, OneDrive, etc.) transfiere un archivo de guardado compartido. Contiene los nombres de la oficina y de la mascota, el idioma de la interfaz, la iluminación y el tema, el aspecto del personal, del usuario y de las mascotas, los muebles adquiridos, la decoración del vestíbulo, los diseños guardados, el progreso de la vida de oficina y los nombres de los álbumes. No incluye los registros de sesión originales, las rutas de proyectos, la decoración de los pisos de cada proyecto, los apodos y notas de las sesiones ni los vínculos de ventanas. La transferencia y la conservación se rigen por la política de cada proveedor; el operador no recibe su archivo de guardado. Desconectar la sincronización o eliminar los datos de su computadora no elimina las copias ya subidas a la nube.
+
+**Versión de la Mac App Store.** Esta versión se ejecuta en el sandbox de macOS y solo lee los registros de sesión de las carpetas que usted permita en la ventana de selección de carpetas. Guarda ese permiso en su computadora para poder leerlas la próxima vez que se abra. No lee información de las ventanas de otras aplicaciones y no incluye la vinculación, apertura ni organización de ventanas de trabajo, ni la sincronización de la partida guardada. La configuración, el progreso y la caché se guardan en la carpeta propia de la aplicación, `~/Library/Containers/com.goweare.cozybusy`, y no en las carpetas de Mac indicadas arriba. Esta carpeta puede permanecer después de eliminar la aplicación; para borrar también los datos, cierre la aplicación por completo desde la barra de menús y elimine esta carpeta.
 
 **Eliminación.** Al desinstalar la aplicación de Microsoft Store se elimina el almacenamiento local del paquete, pero puede quedar una carpeta `%LOCALAPPDATA%\AgentOffice` creada por una versión ZIP anterior. En la versión de Steam o ZIP para Windows, cierre completamente la aplicación y elimine la carpeta `%LOCALAPPDATA%\AgentOffice` para borrar los datos que creó. En Mac, cierre completamente la aplicación desde la barra de menús y elimine las carpetas `~/Library/Application Support/AgentOffice`, `~/Library/WebKit/com.goweare.agentoffice` y `~/Library/Caches/com.goweare.agentoffice`. Si la carpeta de datos se conserva, al reinstalar con el mismo usuario se mantiene el progreso. Los registros de sesión originales no se eliminan y los administra cada herramienta de programación.
 
