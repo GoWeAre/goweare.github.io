@@ -61,7 +61,7 @@ The mobile app and the Toss version sell the same items.
   - Toss version: email us (section 6).
   - Deleting your account removes your saved progress **and any remaining coins and rename tickets, and cannot be undone.** Remove Ads in the mobile app can be restored through the store's "Restore purchases".
 - **Nicknames**
-  - Your first change is free. After that you need a rename ticket, bought or earned by collecting 10 pieces from ads.
+  - Your first change is free. After that you need a rename ticket, bought or earned by collecting 5 pieces from ads.
   - Nicknames may not impersonate the operator or contain profanity, sexual or hateful expressions.
   - A nickname reported by five different players is reset automatically, and you get a free change again.
   - We may reset an inappropriate nickname, and for repeated cases hide you from the ranking and block renaming.
