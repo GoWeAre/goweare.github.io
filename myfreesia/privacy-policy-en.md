@@ -275,7 +275,7 @@ expected date is also calculated only on this device, from your past records.
   (§3.12). Even then, our server does not store them.
 - Period records are not used for notifications, ads or analytics, and are not synced along with your other planner
   records.
-- In **Settings > Period log** you can turn the feature off (your records are kept), or use **Delete all** to
+- In **Settings > Cycle log** (“Period log” in earlier versions) you can turn the feature off (your records are kept), or use **Delete all** to
   erase the records on this device and on the server. After Delete all, only a ciphertext with no records remains on
   the server, and it is deleted when you delete your account.
 
