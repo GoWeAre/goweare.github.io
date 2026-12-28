@@ -1,6 +1,6 @@
 # Política de Privacidade do CozyBusy
 
-**Data de vigência: 2026-12-28**
+**Data de vigência: 2026-12-29**
 
 ---
 
@@ -10,7 +10,7 @@ O CozyBusy ("o app") é um app para Windows e Mac que roda somente no seu comput
 
 **O que o app lê.** Os registros de sessão locais das ferramentas de programação com IA que você conectar, ou seja, Claude Code, Codex, Antigravity, Gemini CLI, OpenCode e Cursor (nomes de projeto, status das tarefas, horários, atividade de solicitações e ferramentas, uso) para exibi-los na tela e em notificações. Os registros originais nunca são modificados e o app não chama nenhum modelo de IA. Os arquivos da pasta de trabalho de uma sessão só são lidos quando você solicita uma pré-visualização.
 
-**Agenda do projeto e registros do Git.** Para a tela de agenda, o app lê o `SCHEDULE.md` nas pastas de projeto que aparecem nos seus registros de sessão e usa o Git local para verificar se esse arquivo teve commit e push. Também lê os registros locais de push do Git para mostrar quantos foram feitos por dia. Ele não se conecta a repositórios remotos. O app altera o `SCHEDULE.md` somente quando você edita a agenda ou ativa o registro automático, e adiciona um texto curto de orientação ao `AGENTS.md` e ao `CLAUDE.md` somente quando você escolhe adicioná-lo.
+**Registros do Git.** Para mostrar quantos pushes foram feitos por dia, o app lê os registros locais de push do Git nas pastas de projeto que aparecem nos seus registros de sessão. Ele não se conecta a repositórios remotos nem altera os arquivos dos seus projetos.
 
 **Informações das janelas de trabalho.** O app lê informações das janelas para vincular, abrir e organizar suas janelas de trabalho e para omitir a notificação de conclusão de um trabalho que você já está vendo. No Windows, ele verifica os títulos e os nomes de programa das janelas abertas para selecionar as de IDE e terminal compatíveis e não mantém informações das demais. No Mac, lê os títulos das janelas de IDE e terminal compatíveis somente se você conceder a permissão de Acessibilidade. Ao organizar janelas, também usa a posição e o tamanho delas. Um vínculo de janela armazena apenas os números da janela e do processo e o horário de início do programa, não o título. O app não captura o conteúdo das janelas, e nada disso é enviado ao operador.
 

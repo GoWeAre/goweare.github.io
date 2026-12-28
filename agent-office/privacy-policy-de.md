@@ -1,6 +1,6 @@
 # CozyBusy Datenschutzerklärung
 
-**Gültig ab: 2026-12-28**
+**Gültig ab: 2026-12-29**
 
 ---
 
@@ -10,7 +10,7 @@ CozyBusy („die App“) ist eine App für Windows und Mac, die ausschließlich 
 
 **Was die App liest.** Die lokalen Sitzungsprotokolle der KI-Coding-Tools, die Sie verbinden – Claude Code, Codex, Antigravity, Gemini CLI, OpenCode und Cursor – (Projektnamen, Aufgabenstatus, Zeitstempel, Anfragen und Tool-Aktivitäten, Nutzung), um sie auf dem Bildschirm und in Benachrichtigungen anzuzeigen. Die Originalprotokolle werden nie verändert, und die App ruft kein KI-Modell auf. Dateien im Arbeitsordner einer Sitzung werden nur gelesen, wenn Sie eine Vorschau anfordern.
 
-**Projekttermine und Git-Daten.** Für die Terminansicht liest die App `SCHEDULE.md` in den Projektordnern, die in Ihren Sitzungsprotokollen vorkommen, und prüft mit dem lokalen Git, ob diese Datei committet und gepusht wurde. Um die Anzahl der Pushes pro Tag anzuzeigen, liest sie auch die lokalen Git-Push-Einträge. Sie stellt keine Verbindung zu entfernten Repositorys her. Die App ändert `SCHEDULE.md` nur, wenn Sie Termine bearbeiten oder die automatische Aufzeichnung einschalten, und fügt `AGENTS.md` und `CLAUDE.md` nur dann einen kurzen Hinweistext hinzu, wenn Sie dies auswählen.
+**Git-Daten.** Um die Anzahl der Pushes pro Tag anzuzeigen, liest die App die lokalen Git-Push-Einträge in den Projektordnern, die in Ihren Sitzungsprotokollen vorkommen. Sie stellt keine Verbindung zu entfernten Repositorys her und ändert Ihre Projektdateien nicht.
 
 **Informationen zu Arbeitsfenstern.** Die App liest Fensterinformationen, um Ihre Arbeitsfenster zu verknüpfen, zu öffnen und anzuordnen und um Abschlussbenachrichtigungen für Aufgaben auszulassen, die Sie bereits ansehen. Unter Windows prüft sie Titel und Programmnamen geöffneter Fenster, um unterstützte IDE- und Terminalfenster herauszufiltern; Informationen zu anderen Fenstern werden nicht aufbewahrt. Auf dem Mac liest sie die Titel unterstützter IDE- und Terminalfenster nur, wenn Sie die Berechtigung für Bedienungshilfen erteilen. Beim Anordnen werden auch Position und Größe der Fenster verwendet. Eine Fensterverknüpfung speichert nur Fenster- und Prozessnummer sowie die Startzeit des Programms, nicht den Fenstertitel. Fensterinhalte werden nicht aufgezeichnet, und nichts davon wird an den Betreiber gesendet.
 

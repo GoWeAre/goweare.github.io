@@ -1,6 +1,6 @@
 # CozyBusy Privacy Policy
 
-**Effective date: 2026-12-28**
+**Effective date: 2026-12-29**
 
 ---
 
@@ -10,7 +10,7 @@ CozyBusy ("the app") is a Windows and Mac app that runs only on your computer. T
 
 **What the app reads.** Local session logs of the AI coding tools you connect: Claude Code, Codex, Antigravity, Gemini CLI, OpenCode and Cursor (project names, task status, timestamps, request and tool activity, usage) to show them on screen and in notifications. Original logs are never modified and the app does not call any AI model. Files in a session's working folder are read only when you request a preview.
 
-**Project schedules and Git records.** For the schedule screen, the app reads `SCHEDULE.md` in the project folders named in your session logs and uses local Git to check whether that file has been committed and pushed. It also reads local Git push records to show the number of pushes per day. It does not connect to remote repositories. The app changes `SCHEDULE.md` only when you edit the schedule or turn on automatic recording, and adds a short guide to `AGENTS.md` and `CLAUDE.md` only when you choose to add it.
+**Git records.** To show the number of pushes per day, the app reads local Git push records in the project folders named in your session logs. It does not connect to remote repositories and does not change your project files.
 
 **Work window information.** The app reads window information to link, open and arrange your work windows, and to skip a completion notification for work you are already viewing. On Windows, it checks the titles and program names of open windows to pick out supported IDE and terminal windows, and does not keep information about other windows. On Mac, it reads the titles of supported IDE and terminal windows only if you grant the Accessibility permission. Arranging windows also uses their positions and sizes. A window link stores only the window and process numbers and the program start time, not the window title. The app does not capture window contents, and none of this is sent to the operator.
 

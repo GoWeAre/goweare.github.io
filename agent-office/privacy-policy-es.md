@@ -1,6 +1,6 @@
 # Política de privacidad de CozyBusy
 
-**Fecha de entrada en vigor: 2026-12-28**
+**Fecha de entrada en vigor: 2026-12-29**
 
 ---
 
@@ -10,7 +10,7 @@ CozyBusy ("la aplicación") es una aplicación para Windows y Mac que se ejecuta
 
 **Qué lee la aplicación.** Los registros de sesión locales de las herramientas de programación con IA que usted conecte, es decir, Claude Code, Codex, Antigravity, Gemini CLI, OpenCode y Cursor (nombres de proyecto, estado de las tareas, marcas de tiempo, actividad de solicitudes y herramientas, uso) para mostrarlos en pantalla y en notificaciones. Los registros originales nunca se modifican y la aplicación no llama a ningún modelo de IA. Los archivos de la carpeta de trabajo de una sesión solo se leen cuando usted solicita una vista previa.
 
-**Agenda del proyecto y registros de Git.** Para la pantalla de agenda, la aplicación lee `SCHEDULE.md` en las carpetas de proyecto que aparecen en sus registros de sesión y usa el Git local para comprobar si ese archivo se ha confirmado (commit) y enviado (push). También lee los registros locales de envíos de Git para mostrar cuántos hay por día. No se conecta a repositorios remotos. La aplicación modifica `SCHEDULE.md` solo cuando usted edita la agenda o activa el registro automático, y añade un breve texto de guía a `AGENTS.md` y `CLAUDE.md` solo cuando usted elige añadirlo.
+**Registros de Git.** Para mostrar cuántos envíos (push) hay por día, la aplicación lee los registros locales de envíos de Git en las carpetas de proyecto que aparecen en sus registros de sesión. No se conecta a repositorios remotos ni modifica los archivos de sus proyectos.
 
 **Información de las ventanas de trabajo.** La aplicación lee información de las ventanas para vincular, abrir y organizar sus ventanas de trabajo, y para omitir el aviso de finalización de un trabajo que ya está viendo. En Windows, comprueba los títulos y los nombres de programa de las ventanas abiertas para seleccionar las de IDE y terminal compatibles, y no conserva información de las demás. En Mac, lee los títulos de las ventanas de IDE y terminal compatibles solo si usted concede el permiso de Accesibilidad. Al organizar ventanas también usa su posición y tamaño. Un vínculo de ventana guarda solo los números de ventana y de proceso y la hora de inicio del programa, no el título. La aplicación no captura el contenido de las ventanas y nada de esto se envía al operador.
 
