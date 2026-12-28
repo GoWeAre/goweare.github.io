@@ -1,6 +1,6 @@
 # My Freesia Privacy Policy
 
-**Last updated: 2026-12-27**
+**Last updated: 2026-12-29**
 **Effective date: 2026-10-27**
 
 **Rewarded-ad amendment notice (2026-11-03):** The advertising provisions in §12 apply from 2026-11-03. Ads are shown only after confirming you are 16 or older and completing any required consent steps.
@@ -16,6 +16,10 @@
 **Usage time stats notice (from the usage time stats update; effective on its release date):** To improve the app and produce usage time statistics, the app sends our server the times it was open on screen, grouped by a random number (plus your account identifier if you are signed in) (§3.6). We never send your name, email or anything you write. You can turn it off in **Settings > Usage time stats**, and records are deleted automatically after 1 year (§6).
 
 **Pet notice (from the pet egg update; effective on its release date):** The pet's currency is now called petals instead of carrots, and we added eggs that hatch into an animal based on how often you do planner activities (§3.3). People 16 or older can also choose to watch a rewarded ad on the pet screen (§12). We are also correcting our earlier statement that a signed-in user's pet growth is stored only on the device. Since the November 2026 update it has also been stored on our server so your pet carries over when you change devices, and it is deleted when you delete your account (§6).
+
+**AI chat with your pet notice (from the AI chat update):** We are adding a feature where artificial intelligence (AI) answers as your pet, based on what you wrote in your diary. Only if you separately agree, your conversation and diary content are sent to OpenAI in the United States, and we ask for one more separate consent for period records (§3.12, §5.1). You can keep using every other feature without agreeing. For people who signed up before 2026-12-29, the feature opens from 2027-01-28.
+
+**Notice period change (from 2027-01-28):** We are shortening the advance notice for changes that work against you from 30 days to 7 days, and will ask for your separate consent before starting a new third-party sharing or overseas transfer (§10).
 
 **Ads discontinued (2026-11-16):** Starting with the update that removes ads, the app no longer requests ads and no longer includes the Google AdMob SDK or Google's consent tool (UMP). Sticker sets can be tried free for 24 hours, once per set, without ads. While you use an earlier version that offers ads, the advertising provisions in §12 continue to apply.
 
@@ -266,11 +270,36 @@ expected date is also calculated only on this device, from your past records.
   code** shown to you; it is never sent to the server. This means neither we nor our server provider can see your
   period dates. If you lose your recovery code, your records cannot be restored on a new device, and we cannot
   recover them for you.
+- As an exception, if you separately agree to let **AI chat with your pet** use your period records and you ask about
+  your period, the dates are decrypted on this device and pass through our server to OpenAI while the answer is made
+  (§3.12). Even then, our server does not store them.
 - Period records are not used for notifications, ads or analytics, and are not synced along with your other planner
   records.
 - In **Settings > Period log** you can turn the feature off (your records are kept), or use **Delete all** to
   erase the records on this device and on the server. After Delete all, only a ciphertext with no records remains on
   the server, and it is deleted when you delete your account.
+
+### 3.12 AI chat with your pet
+
+Your pet's answers are made by artificial intelligence, not a person. They can be wrong, and they do not replace
+advice from professionals such as doctors or lawyers.
+
+- **Consent:** We ask for your consent the first time you use it. You can withdraw it at any time in **Settings >
+  AI pet chat**, and nothing is sent after that.
+- **What is sent:** what you say and the messages just before it; your pet's name, kind and personality; your app
+  language; and the parts of your notes, moods, to-dos, events, challenges, mandala charts, D-days and goals needed
+  for the answer. Photos, your email and your account identifier are not sent. If something you wrote includes a name
+  or contact details, those may be sent along with it.
+- **Period records:** only if you separately agree, and only when you ask about your period, the recorded dates and
+  the next expected date are sent. This is sensitive health information, so it is off by default.
+- **Purpose:** only to make the answer and to block harmful questions and answers. It is not used for ads, and OpenAI
+  does not use it to train AI.
+- **Storage:** our server does not store the conversation or the diary content sent, and the conversation disappears
+  when you close the app. We store the date, time and result of each chat (answered, blocked, chats added) to count
+  daily chats, and the time you agreed and the name of the AI model to confirm your consent.
+- **Reports:** if you report an answer, only that question and answer are stored on our server for us to review.
+- **When you may need help:** if something looks dangerous, such as talk of hurting yourself, we show helplines. We do
+  not automatically contact any other organization.
 
 ## 4. Permissions
 
@@ -300,6 +329,7 @@ only as far as needed to run the service.
 | Apple Inc. | Sign in with Apple, token revocation on account deletion, delivering push notifications (APNs), App Store payments and server notifications | https://www.apple.com/legal/privacy/ |
 | Google LLC | Google sign-in (if you choose it), public holiday lookup, fonts for PDFs, Google Play Billing and Real-time developer notifications (Android); optional AdMob rewarded ads (§12) | https://policies.google.com/privacy |
 | Kakao Corp. | Kakao sign-in (if you choose it); unlinking the app from your Kakao account when you delete your account | https://www.kakao.com/policy/privacy |
+| OpenAI OpCo, LLC | Making answers and checking for harmful content in AI chat with your pet (if you agree) | https://openai.com/policies/data-processing-addendum/ |
 
 ### 5.1 International transfers
 
@@ -310,8 +340,12 @@ Some processors handle personal information outside Korea. As required by law, w
 | Supabase Inc. | Republic of Korea (stored in the Seoul region). The processor is a US company and may process or access data from outside Korea when needed to run server functions or handle incidents | Account identifier, sign-in provider information (email, name, profile photo address, nickname), planner records (including notes, mood, D-days and calendar marks), encrypted period records (which neither we nor the processor can open), diary photos, petal records and pet state, purchase verification records, push tokens and reminder content, access logs | Whenever you use the app, over an encrypted connection | Until you delete your account (except as noted in §6) |
 | Apple Inc. | United States | (With Apple sign-in) sign-in authentication requests, token revocation request on account deletion, push tokens and reminder content (notification title, event title), account identifier on purchase | On sign-in, deletion, notification and purchase, over an encrypted connection | Per each company's policy |
 | Google LLC | United States | (With Google sign-in) sign-in authentication information; IP address when looking up holidays or fonts; (Android purchases) account identifier and purchase token | On sign-in, lookup and purchase, over an encrypted connection | Per each company's policy |
+| OpenAI OpCo, LLC | United States and others (a US company that may process data on servers in other countries) | (If you agree) the conversation, pet details and diary content in §3.12; (if you separately agree) period dates and expected date | Each time you talk to your pet, over an encrypted connection | Up to 30 days; longer if needed by law or for safety |
 
-If you do not want your information transferred abroad, you can use guest mode (nothing is stored on the
+No overseas transfer for AI chat takes place if you do not agree or if you withdraw your consent in Settings. In that
+case only AI chat is unavailable.
+
+For the other transfers, if you do not want your information transferred abroad, you can use guest mode (nothing is stored on the
 server) or delete your account. In that case syncing between devices and purchases that require sign-in are not available.
 
 ## 6. Retention and deletion
@@ -326,6 +360,9 @@ server) or delete your account. In that case syncing between devices and purchas
 - Records of sent event reminders are deleted automatically 30 days after they are sent.
 - Usage time records (§3.6) are deleted automatically after 1 year. When you delete your account, its usage
   time records are deleted immediately as well.
+- AI chat counts and the questions and answers you report are deleted automatically after 90 days. Consent records are
+  kept until you withdraw your consent or delete your account. When you delete your account, all of these are deleted
+  immediately.
 - Access logs are deleted automatically when the server provider's log retention period ends. A record of
   the account deletion (such as the deleted account's identifier) may remain in these logs until then.
 - The payment history itself is kept by Apple or Google, whichever processed the payment, under its own
@@ -366,12 +403,14 @@ without delay. A guardian can ask us to delete it by emailing us below.
 - Diary photo storage is private, and only you can access your account's folder.
 - Your sign-in session and app lock passcode are kept in the device Keychain.
 - Period records are sent to the server only after being encrypted on your device (end-to-end encryption), and the key is never sent to the server (§3.11).
+  Dates sent with your separate consent in AI chat are an exception, described in §3.12.
 
 ## 10. Changes to this policy
 
-If this policy changes, we will let you know through an in-app notice or an update, at least 7 days before
-the change takes effect. Changes that work against you, such as using information we already have for new
-purposes or starting a new third-party sharing or overseas transfer, will be announced 30 days in advance.
+If this policy changes, we will let you know through an in-app notice or an update at least 7 days before the
+change takes effect. Before using information we already have for new purposes, or starting a new third-party sharing
+or overseas transfer, we will ask for your separate consent, and we will not use your information for that purpose
+unless you agree. Until 2027-01-28, changes that work against you are announced 30 days in advance.
 However, when we add a new feature and it stores new items only when you use that feature, the change applies
 from that update, and we announce it at the top of this policy and in the update notes.
 
@@ -391,7 +430,7 @@ policy in effect at that time applies.
 
 Ads are requested only when someone **16 or older** who is **signed in** taps “Watch an ad for 50 cm” on a
 tape roll or one of the “Watch an ad” buttons on the pet screen (hatch now, new egg, call back; from the pet
-egg update). The first time you tap one, we ask you to confirm that you are 16 or older. We do not collect your
+egg update), or the button in AI chat that lets you watch an ad to talk more. The first time you tap one, we ask you to confirm that you are 16 or older. We do not collect your
 birth date; only your selected age range is saved on this device. If you choose under 16, no ads are
 requested, and you can correct a mistaken selection under **Age for optional ads** in Settings. You can use
 basic features and buy tape rolls without watching ads, and you can use petals for the pet features instead.
@@ -406,6 +445,8 @@ the ad, Google signs these values together with the ad transaction number and se
 which checks the signature and then adds 50 cm to that account's tape records (§3.10). Pet ads carry
 only your account identifier and a value marking them as pet ads. Our server does not add that confirmation
 to your account records, though it may remain in access logs.
+AI chat ads carry only your account identifier, a value marking them as AI chat ads and your device's date; once
+confirmed, we add chats to that account. Your conversation and diary content are never sent to the ad company.
 
 ### Advertising data and purposes
 
