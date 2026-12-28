@@ -286,7 +286,7 @@ advice from professionals such as doctors or lawyers.
 
 - **Consent:** We ask for your consent the first time you use it. You can withdraw it at any time in **Settings >
   AI pet chat**, and nothing is sent after that.
-- **What is sent:** what you say and the messages just before it; your pet's name, kind and personality; your app
+- **What is sent:** what you say and your recent messages from that day; your pet's name, kind and personality; your app
   language; and the parts of your notes, moods, to-dos, events, challenges, mandala charts, D-days and goals needed
   for the answer. Photos, your email and your account identifier are not sent. If something you wrote includes a name
   or contact details, those may be sent along with it.
@@ -295,7 +295,7 @@ advice from professionals such as doctors or lawyers.
 - **Purpose:** only to make the answer and to block harmful questions and answers. It is not used for ads, and OpenAI
   does not use it to train AI.
 - **Storage:** our server does not store the conversation or the diary content sent, and the conversation disappears
-  when you close the app. We store the date, time and result of each chat (answered, blocked, chats added) to count
+  when you close the app. Only if you turn on **Keep my chats**, your last 100 chats (500 with Premium) are saved **on this device only**; chats about periods, or where support lines appeared, are not saved. They are erased when you turn it off, delete your account, or remove the app. We store the date, time and result of each chat (answered, blocked, chats added) to count
   daily chats, and the time you agreed and the name of the AI model to confirm your consent.
 - **Reports:** if you report an answer, only that question and answer are stored on our server for us to review.
 - **When you may need help:** if something looks dangerous, such as talk of hurting yourself, we show helplines. We do
